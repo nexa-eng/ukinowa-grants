@@ -1,20 +1,20 @@
 {
  "eval_failed": 0,
- "evaluated": 19,
+ "evaluated": 8,
  "exit_code": 0,
- "grants_added": 6,
- "items": 976,
- "new": 76,
- "prefiltered": 19,
- "ran_at": "2026-11-23T05:09:03.053213+09:00",
- "report_url": "https://nexa-eng.github.io/ukinowa-grants/reports/2026-11-23.html",
+ "grants_added": 5,
+ "items": 977,
+ "new": 48,
+ "prefiltered": 8,
+ "ran_at": "2026-11-30T05:09:35.942065+09:00",
+ "report_url": "https://nexa-eng.github.io/ukinowa-grants/reports/2026-11-30.html",
  "sources_failed": [
   "7midori-josei: FetchError"
  ],
  "sources_ok": 23,
  "usage": {
-  "cache_read_input_tokens": 70254,
-  "input_tokens": 72331,
-  "output_tokens": 4766
+  "cache_read_input_tokens": 27321,
+  "input_tokens": 25566,
+  "output_tokens": 3595
  }
 }

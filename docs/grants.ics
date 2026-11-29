@@ -6,23 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:うきのわ 助成金の締切
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:caf0d76dbb55bd42-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:締切: 「ボラサポ・令和8年熊本地震」第2回中長期
- 助成
-DESCRIPTION:令和8年熊本地震の被災地で、31日以上続ける緊
- 急支援や、住まいや暮らしを取り戻すための復旧支援
- の活動に使える資金です。活動する人への人件費も応
- 募できます。\n上限: 300万円\nhttps://www.akaihane.or.jp/saigai-n
- ews/50880/
-TRANSP:TRANSPARENT
-URL:https://www.akaihane.or.jp/saigai-news/50880/
-END:VEVENT
-BEGIN:VEVENT
 UID:db41c5c371ed2f77-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:締切: 令和９（2027）年度 住まいとコミュニティづ
@@ -37,7 +22,7 @@ URL:https://fields.canpan.info/grant/detail/2538
 END:VEVENT
 BEGIN:VEVENT
 UID:db41c5c371ed2f77-1@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:締切21日前: 令和９（2027）年度 住まいとコミュニ
@@ -52,7 +37,7 @@ URL:https://fields.canpan.info/grant/detail/2538
 END:VEVENT
 BEGIN:VEVENT
 UID:db41c5c371ed2f77-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:締切7日前: 令和９（2027）年度 住まいとコミュニ
@@ -66,8 +51,62 @@ TRANSP:TRANSPARENT
 URL:https://fields.canpan.info/grant/detail/2538
 END:VEVENT
 BEGIN:VEVENT
+UID:093b76935f676894-0@ukinowa-grants
+DTSTAMP:20261129T200935Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:締切: 令和8年熊本地震 熊本県南エリアにおける生
+ 活・生業・地域コミュニティの緊急復旧支援事業（休
+ 眠預金 2026年度緊急枠 実行団体公募）
+DESCRIPTION:令和8年熊本地震で被害を受けた熊本県南エリ
+ アで、子どもの居場所づくり、地場農家や事業者の再
+ 建、住民交流拠点の運営や高齢者・外国人世帯への生
+ 活支援などに取り組む団体を支える資金です。事務局
+ 体制の強化や関係団体との課題解決の取り組みにも使
+ えます。\n上限: 2\,000万円\nhttps://players-koubolist.kyuplat.com/
+ result/565
+TRANSP:TRANSPARENT
+URL:https://players-koubolist.kyuplat.com/result/565
+END:VEVENT
+BEGIN:VEVENT
+UID:093b76935f676894-1@ukinowa-grants
+DTSTAMP:20261129T200935Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:締切21日前: 令和8年熊本地震 熊本県南エリアにお
+ ける生活・生業・地域コミュニティの緊急復旧支援事
+ 業（休眠預金 2026年度緊急枠 実行団体公募）
+DESCRIPTION:令和8年熊本地震で被害を受けた熊本県南エリ
+ アで、子どもの居場所づくり、地場農家や事業者の再
+ 建、住民交流拠点の運営や高齢者・外国人世帯への生
+ 活支援などに取り組む団体を支える資金です。事務局
+ 体制の強化や関係団体との課題解決の取り組みにも使
+ えます。\n上限: 2\,000万円\nhttps://players-koubolist.kyuplat.com/
+ result/565
+TRANSP:TRANSPARENT
+URL:https://players-koubolist.kyuplat.com/result/565
+END:VEVENT
+BEGIN:VEVENT
+UID:093b76935f676894-2@ukinowa-grants
+DTSTAMP:20261129T200935Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:締切7日前: 令和8年熊本地震 熊本県南エリアにお
+ ける生活・生業・地域コミュニティの緊急復旧支援事
+ 業（休眠預金 2026年度緊急枠 実行団体公募）
+DESCRIPTION:令和8年熊本地震で被害を受けた熊本県南エリ
+ アで、子どもの居場所づくり、地場農家や事業者の再
+ 建、住民交流拠点の運営や高齢者・外国人世帯への生
+ 活支援などに取り組む団体を支える資金です。事務局
+ 体制の強化や関係団体との課題解決の取り組みにも使
+ えます。\n上限: 2\,000万円\nhttps://players-koubolist.kyuplat.com/
+ result/565
+TRANSP:TRANSPARENT
+URL:https://players-koubolist.kyuplat.com/result/565
+END:VEVENT
+BEGIN:VEVENT
 UID:2e7cee5f15638c5d-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:締切: 2027年度 環境分野の次世代育成支援活動への
@@ -83,7 +122,7 @@ URL:https://fields.canpan.info/grant/detail/2352
 END:VEVENT
 BEGIN:VEVENT
 UID:2e7cee5f15638c5d-1@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:締切21日前: 2027年度 環境分野の次世代育成支援活
@@ -99,7 +138,7 @@ URL:https://fields.canpan.info/grant/detail/2352
 END:VEVENT
 BEGIN:VEVENT
 UID:2e7cee5f15638c5d-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:締切7日前: 2027年度 環境分野の次世代育成支援活
@@ -115,7 +154,7 @@ URL:https://fields.canpan.info/grant/detail/2352
 END:VEVENT
 BEGIN:VEVENT
 UID:167acf6f46182b13-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:締切: SoilxMUFG（2026年度）
@@ -129,7 +168,7 @@ URL:https://fields.canpan.info/grant/detail/2539
 END:VEVENT
 BEGIN:VEVENT
 UID:167acf6f46182b13-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:締切7日前: SoilxMUFG（2026年度）
@@ -143,7 +182,7 @@ URL:https://fields.canpan.info/grant/detail/2539
 END:VEVENT
 BEGIN:VEVENT
 UID:cfedcf8f7cd4065a-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:締切: ノエビアグリーン財団 2026年度助成事業
@@ -157,7 +196,7 @@ URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2311
 END:VEVENT
 BEGIN:VEVENT
 UID:cfedcf8f7cd4065a-1@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:締切21日前: ノエビアグリーン財団 2026年度助成事
@@ -172,7 +211,7 @@ URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2311
 END:VEVENT
 BEGIN:VEVENT
 UID:cfedcf8f7cd4065a-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:締切7日前: ノエビアグリーン財団 2026年度助成事
@@ -187,7 +226,7 @@ URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2311
 END:VEVENT
 BEGIN:VEVENT
 UID:43e9e63bd4470b46-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:締切: 赤い羽根福祉基金 2027年度事業助成
@@ -202,7 +241,7 @@ URL:https://www.akaihane.or.jp/subsidies/sub-kikin/50818/
 END:VEVENT
 BEGIN:VEVENT
 UID:43e9e63bd4470b46-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:締切7日前: 赤い羽根福祉基金 2027年度事業助成
@@ -217,7 +256,7 @@ URL:https://www.akaihane.or.jp/subsidies/sub-kikin/50818/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c3a70a7e6c4f5ad-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:締切: 2027年度 金融相談等活動助成 追加募集
@@ -231,7 +270,7 @@ URL:https://fields.canpan.info/grant/detail/2455
 END:VEVENT
 BEGIN:VEVENT
 UID:4c3a70a7e6c4f5ad-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:締切7日前: 2027年度 金融相談等活動助成 追加募集
@@ -244,22 +283,8 @@ TRANSP:TRANSPARENT
 URL:https://fields.canpan.info/grant/detail/2455
 END:VEVENT
 BEGIN:VEVENT
-UID:3898ceb240cc4017-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:締切: 公益財団法人大阪コミュニティ財団 2027年度
- 助成
-DESCRIPTION:1年以上の活動実績がある非営利団体が、2027年4
- 月から2028年3月までに行う公益のための事業に使える助
- 成金です。法人格がなくても応募できます。\n上限: —\
- nhttps://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2283
-TRANSP:TRANSPARENT
-URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2283
-END:VEVENT
-BEGIN:VEVENT
 UID:f9e1cbf7be69d697-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:締切: 2027年度 POSC社会貢献活動支援のための助成
@@ -273,24 +298,8 @@ TRANSP:TRANSPARENT
 URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2299
 END:VEVENT
 BEGIN:VEVENT
-UID:f9e1cbf7be69d697-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:締切7日前: 2027年度 POSC社会貢献活動支援のための
- 助成
-DESCRIPTION:パチンコ・パチスロ依存問題の予防と解決、子
- どもの居場所づくりや学習支援・情操教育など子ども
- の健全育成、全国規模の社会貢献事業に使える助成金
- です。2027年4月から2028年3月までの1年間に行う事業が対
- 象です。\n上限: 150万円\nhttps://www.fukushi-kumamoto.or.jp/pages/
- 73/detail=1/b_id=367/r_id=2299
-TRANSP:TRANSPARENT
-URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2299
-END:VEVENT
-BEGIN:VEVENT
 UID:bb4b8a41c1a734c5-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:締切: 公益財団法人みらいRITA 第10回助成金募集（2
@@ -305,24 +314,8 @@ TRANSP:TRANSPARENT
 URL:https://fields.canpan.info/grant/detail/2545
 END:VEVENT
 BEGIN:VEVENT
-UID:bb4b8a41c1a734c5-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:締切7日前: 公益財団法人みらいRITA 第10回助成金募
- 集（2026年度）
-DESCRIPTION:「持続可能な社会と幸せな暮らし（ウェルビー
- イング）」を伝えるゲーム、アート、ワークショップ
- 、物語・映像作品のアイデアづくりと実施に使える助
- 成金です。自然体験や多世代を巻き込むワークショッ
- プなども対象です。\n上限: 50万円\nhttps://fields.canpan.info/
- grant/detail/2545
-TRANSP:TRANSPARENT
-URL:https://fields.canpan.info/grant/detail/2545
-END:VEVENT
-BEGIN:VEVENT
 UID:aa56f0a9fb35a872-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:締切: 棚田の守り人応援基金～美しい棚田を、未
@@ -337,7 +330,7 @@ URL:https://fields.canpan.info/grant/detail/2548
 END:VEVENT
 BEGIN:VEVENT
 UID:aa56f0a9fb35a872-1@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:締切21日前: 棚田の守り人応援基金～美しい棚田を
@@ -352,7 +345,7 @@ URL:https://fields.canpan.info/grant/detail/2548
 END:VEVENT
 BEGIN:VEVENT
 UID:aa56f0a9fb35a872-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:締切7日前: 棚田の守り人応援基金～美しい棚田を
@@ -367,7 +360,7 @@ URL:https://fields.canpan.info/grant/detail/2548
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ec49e3b1bbc84f-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:締切: 第6回「ソーシャル・グッド基金」公募助成
@@ -382,7 +375,7 @@ URL:https://fields.canpan.info/grant/detail/2549
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ec49e3b1bbc84f-1@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:締切21日前: 第6回「ソーシャル・グッド基金」公
@@ -398,7 +391,7 @@ URL:https://fields.canpan.info/grant/detail/2549
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ec49e3b1bbc84f-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:締切7日前: 第6回「ソーシャル・グッド基金」公募
@@ -414,7 +407,7 @@ URL:https://fields.canpan.info/grant/detail/2549
 END:VEVENT
 BEGIN:VEVENT
 UID:9ba5dd830bbcb8ec-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:締切: 第６回「日本の学び応援基金」
@@ -428,7 +421,7 @@ URL:https://fields.canpan.info/grant/detail/2550
 END:VEVENT
 BEGIN:VEVENT
 UID:9ba5dd830bbcb8ec-1@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:締切21日前: 第６回「日本の学び応援基金」
@@ -442,7 +435,7 @@ URL:https://fields.canpan.info/grant/detail/2550
 END:VEVENT
 BEGIN:VEVENT
 UID:9ba5dd830bbcb8ec-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:締切7日前: 第６回「日本の学び応援基金」
@@ -456,7 +449,7 @@ URL:https://fields.canpan.info/grant/detail/2550
 END:VEVENT
 BEGIN:VEVENT
 UID:c6c5419e0a78b893-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:締切: 公益財団法人ヤマト福祉財団 2027年度助成金
@@ -473,26 +466,51 @@ TRANSP:TRANSPARENT
 URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=1922
 END:VEVENT
 BEGIN:VEVENT
-UID:c6c5419e0a78b893-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:締切7日前: 公益財団法人ヤマト福祉財団 2027年度
- 助成金（障がい者給料増額支援助成金・障がい者福祉
- 助成金）
-DESCRIPTION:障がいのある方の給料を増やす事業の設備購入
- 費と、障がいのある方の幸せにつながる会議・講演会
- 、ボランティア活動、スポーツ・文化活動、調査・出
- 版などの費用を助成します。障がい者福祉助成金は、
- 福祉事業所に限らずボランティア団体やサークルも応
- 募できます。\n上限: 100万円\nhttps://www.fukushi-kumamoto.or.jp/
- pages/73/detail=1/b_id=367/r_id=1922
+UID:ca7fffc41f7bac78-0@ukinowa-grants
+DTSTAMP:20261129T200935Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:締切: なごみ平和財団2026年度支援活動助成金
+DESCRIPTION:心の困りごとなどで、暮らし・学び・仕事・社
+ 会参加に支えが必要な人を直接支える民間の活動に使
+ える助成金です。生活支援、教育支援、就労支援、社
+ 会参加支援の事業やプロジェクトが対象です。\n上限: 1
+ 00万円\nhttps://fields.canpan.info/grant/detail/2554
 TRANSP:TRANSPARENT
-URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=1922
+URL:https://fields.canpan.info/grant/detail/2554
+END:VEVENT
+BEGIN:VEVENT
+UID:ca7fffc41f7bac78-1@ukinowa-grants
+DTSTAMP:20261129T200935Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:締切21日前: なごみ平和財団2026年度支援活動助成
+ 金
+DESCRIPTION:心の困りごとなどで、暮らし・学び・仕事・社
+ 会参加に支えが必要な人を直接支える民間の活動に使
+ える助成金です。生活支援、教育支援、就労支援、社
+ 会参加支援の事業やプロジェクトが対象です。\n上限: 1
+ 00万円\nhttps://fields.canpan.info/grant/detail/2554
+TRANSP:TRANSPARENT
+URL:https://fields.canpan.info/grant/detail/2554
+END:VEVENT
+BEGIN:VEVENT
+UID:ca7fffc41f7bac78-2@ukinowa-grants
+DTSTAMP:20261129T200935Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:締切7日前: なごみ平和財団2026年度支援活動助成金
+DESCRIPTION:心の困りごとなどで、暮らし・学び・仕事・社
+ 会参加に支えが必要な人を直接支える民間の活動に使
+ える助成金です。生活支援、教育支援、就労支援、社
+ 会参加支援の事業やプロジェクトが対象です。\n上限: 1
+ 00万円\nhttps://fields.canpan.info/grant/detail/2554
+TRANSP:TRANSPARENT
+URL:https://fields.canpan.info/grant/detail/2554
 END:VEVENT
 BEGIN:VEVENT
 UID:ef615ca11e2d3254-0@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:締切: 第16回 杉浦地域医療振興助成（活動分野）
@@ -507,7 +525,7 @@ URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2310
 END:VEVENT
 BEGIN:VEVENT
 UID:ef615ca11e2d3254-1@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:締切21日前: 第16回 杉浦地域医療振興助成（活動分
@@ -523,7 +541,7 @@ URL:https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2310
 END:VEVENT
 BEGIN:VEVENT
 UID:ef615ca11e2d3254-2@ukinowa-grants
-DTSTAMP:20261122T200903Z
+DTSTAMP:20261129T200935Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:締切7日前: 第16回 杉浦地域医療振興助成（活動分

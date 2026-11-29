@@ -1,53 +1,5 @@
 [
  {
-  "amount_max_yen": 3000000,
-  "amount_note": "1件300万円以内です。人件費は対象者の条件によって上限額が決まっています。ボラGO（内閣府の交通費補助）の対象になる経費は、そちらを優先して使うよう求められています。",
-  "apply_url": "https://www.akaihane.or.jp/saigai-news/50880/",
-  "deadline": "2026-11-27",
-  "deadline_note": "受付は2026年11月10日から11月27日23時59分まで。応募はウェブの応募フォーム（e応募）だけで受け付けます。第2回短期助成に応募した団体も、条件を満たせば応募できます。",
-  "eligible_types": [
-   "任意団体",
-   "NPO法人",
-   "ボランティアグループ"
-  ],
-  "first_seen": "2026-11-16",
-  "fit_programs": [
-   "01",
-   "02",
-   "03"
-  ],
-  "fit_reason": "令和8年熊本地震の被災者支援が対象で、うきのわの震災復興支援（避難受入、給水、物資配布、相談）に直結します。ボランティアグループも応募でき、規約・役員名簿・5名以上の構成員がそろえば任意団体のままで応募できそうですが、締切が11月27日と近いため、外部の連携先の承諾を得るなど急いで準備する必要があります。",
-  "fit_score": 90,
-  "is_grant_program": true,
-  "last_checked": "2026-11-16",
-  "program_key": "中央共同募金会|ボラサポ・令和8年熊本地震 中長期助成",
-  "provider": "社会福祉法人中央共同募金会（赤い羽根共同募金）",
-  "public_ok": true,
-  "region_scope": "熊本県",
-  "source_dedicated": true,
-  "source_id": "akaihane-vorasapo",
-  "source_name": "中央共同募金会 ボラサポ",
-  "status": "open",
-  "summary": "令和8年熊本地震の被災地で、31日以上続ける緊急支援や、住まいや暮らしを取り戻すための復旧支援の活動に使える資金です。活動する人への人件費も応募できます。",
-  "themes": [
-   "災害",
-   "復興",
-   "被災者支援",
-   "ボランティア",
-   "中長期支援"
-  ],
-  "title": "「ボラサポ・令和8年熊本地震」第2回中長期助成",
-  "url": "https://www.akaihane.or.jp/saigai-news/50880/",
-  "also_at": [
-   {
-    "source_name": "熊本県共同募金会（赤い羽根くまもと）",
-    "url": "https://www.akaihane-kumamoto.jp/2026/11/16/4127/"
-   }
-  ],
-  "decide_by": "2026-11-19",
-  "decide_rush_days": 11
- },
- {
   "amount_max_yen": 1200000,
   "amount_note": "1件120万円以内です（成果報告会などへの参加交通費を含みます）。希望額どおりにならないことがあり、始めたばかりの活動は少額になることがあります。昨年度は172件の応募に対して19件が採択されました。",
   "apply_url": "https://fields.canpan.info/grant/detail/2538",
@@ -92,6 +44,51 @@
   "also_at": [],
   "decide_by": "2026-12-22",
   "decide_rush_days": null
+ },
+ {
+  "title": "令和8年熊本地震 熊本県南エリアにおける生活・生業・地域コミュニティの緊急復旧支援事業（休眠預金 2026年度緊急枠 実行団体公募）",
+  "provider": "特定非営利活動法人エティック（休眠預金の資金分配団体）",
+  "summary": "令和8年熊本地震で被害を受けた熊本県南エリアで、子どもの居場所づくり、地場農家や事業者の再建、住民交流拠点の運営や高齢者・外国人世帯への生活支援などに取り組む団体を支える資金です。事務局体制の強化や関係団体との課題解決の取り組みにも使えます。",
+  "deadline": "2026-12-21",
+  "deadline_note": "2026年12月21日17時締切。申請には公募説明会への参加または説明会動画の視聴と、個別相談会（申込は12月18日まで）への参加が必須です。",
+  "amount_max_yen": 20000000,
+  "amount_note": "平均1,500万円規模（1,000万円〜2,000万円程度の幅を想定）。採択予定は6団体。助成期間は契約日（2027年2月以降予定）から1年以内。",
+  "eligible_types": [
+   "任意団体",
+   "NPO法人",
+   "一般社団法人",
+   "企業",
+   "その他の地域団体"
+  ],
+  "region_scope": "熊本県",
+  "themes": [
+   "震災復興",
+   "子どもの居場所",
+   "コミュニティ拠点",
+   "生業再建",
+   "多文化共生"
+  ],
+  "fit_programs": [
+   "01",
+   "03",
+   "05"
+  ],
+  "fit_score": 88,
+  "fit_reason": "宇城市が対象地域に明記され、法人格の有無を問わないため任意団体のうきのわも応募でき、震災復興支援やTOYONO-VAの住民交流拠点づくりに直結します。ただし個別相談会への参加が必須で、規程類などの体制要件と1,000万円以上の事業規模への備えが必要なので、早めの相談申込が大切です。",
+  "apply_url": "https://players-koubolist.kyuplat.com/result/565",
+  "program_key": "エティック|令和8年熊本地震 熊本県南エリアにおける生活・生業・地域コミュニティの緊急復旧支援事業",
+  "is_grant_program": true,
+  "url": "https://players-koubolist.kyuplat.com/result/565",
+  "source_id": "kyuplat-players-koubo",
+  "source_name": "休プラ 実行団体・支援対象団体の公募一覧",
+  "source_dedicated": true,
+  "public_ok": true,
+  "first_seen": "2026-11-30",
+  "last_checked": "2026-11-30",
+  "status": "open",
+  "also_at": [],
+  "decide_by": "2026-12-03",
+  "decide_rush_days": 21
  },
  {
   "amount_max_yen": null,
@@ -435,51 +432,6 @@
   "url": "https://fields.canpan.info/grant/detail/2455",
   "also_at": [],
   "decide_by": "2026-11-20",
-  "decide_rush_days": null
- },
- {
-  "amount_max_yen": null,
-  "amount_note": "金額はこのページに書かれていません。財団のホームページで確認が必要です。",
-  "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2283",
-  "deadline": "2026-11-24",
-  "deadline_note": "受付期間は2026年10月1日〜11月24日（当日消印有効）。郵送またはメールで申請します。",
-  "eligible_types": [
-   "任意団体",
-   "NPO法人",
-   "一般社団法人",
-   "非営利団体（法人格不問）"
-  ],
-  "first_seen": "2026-10-12",
-  "fit_programs": [
-   "01",
-   "02",
-   "03",
-   "04",
-   "05"
-  ],
-  "fit_reason": "法人格を問わないため任意団体のうきのわも応募でき、幅広い公益事業が対象なので震災復興や地域拠点の事業にも使える可能性があります。ただし「1年以上の活動実績」が条件で、対象地域や金額もこのページでは分からないため、財団のホームページで確認が必要です。",
-  "fit_score": 55,
-  "is_grant_program": true,
-  "last_checked": "2026-10-12",
-  "program_key": "大阪コミュニティ財団|助成",
-  "provider": "公益財団法人大阪コミュニティ財団（OCF）",
-  "public_ok": true,
-  "region_scope": "不明",
-  "source_dedicated": true,
-  "source_id": "kumamoto-shakyo-grants",
-  "source_name": "熊本県社会福祉協議会 助成金情報",
-  "status": "open",
-  "summary": "1年以上の活動実績がある非営利団体が、2027年4月から2028年3月までに行う公益のための事業に使える助成金です。法人格がなくても応募できます。",
-  "themes": [
-   "公益事業",
-   "地域福祉",
-   "市民活動",
-   "非営利団体"
-  ],
-  "title": "公益財団法人大阪コミュニティ財団 2027年度助成",
-  "url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2283",
-  "also_at": [],
-  "decide_by": "2026-11-03",
   "decide_rush_days": null
  },
  {
@@ -1040,6 +992,50 @@
   "url": "https://www.janpia.or.jp/news/janpia/notice/news_20260731_01.html",
   "also_at": [],
   "decide_by": null,
+  "decide_rush_days": null
+ },
+ {
+  "title": "なごみ平和財団2026年度支援活動助成金",
+  "provider": "なごみ平和財団",
+  "summary": "心の困りごとなどで、暮らし・学び・仕事・社会参加に支えが必要な人を直接支える民間の活動に使える助成金です。生活支援、教育支援、就労支援、社会参加支援の事業やプロジェクトが対象です。",
+  "deadline": "2027-01-08",
+  "deadline_note": "募集期間は2026年11月9日〜2027年1月8日で、メールで受け付けます。結果は2027年1月中に通知され、交付は2027年3月の予定です。",
+  "amount_max_yen": 1000000,
+  "amount_note": "年間6件程度、総額600万円の予定です。対象期間は2027年4月1日〜2028年3月31日です。",
+  "eligible_types": [
+   "個人",
+   "任意団体",
+   "NPO法人",
+   "一般社団法人",
+   "法人"
+  ],
+  "region_scope": "全国",
+  "themes": [
+   "精神的な困難",
+   "生活支援",
+   "就労支援",
+   "社会参加",
+   "教育支援"
+  ],
+  "fit_programs": [
+   "01",
+   "03"
+  ],
+  "fit_score": 35,
+  "fit_reason": "法人格を問わないため、任意団体のうきのわも応募できます。ただし対象は心の困りごとを抱える人への直接の支援に限られるため、震災後の心のケアや相談、TOYONO-VAを社会参加の場として使う事業に組み立て直せば検討できる程度の関わりです。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2554",
+  "program_key": "なごみ平和財団|支援活動助成金",
+  "is_grant_program": true,
+  "url": "https://fields.canpan.info/grant/detail/2554",
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "source_dedicated": true,
+  "public_ok": true,
+  "first_seen": "2026-11-30",
+  "last_checked": "2026-11-30",
+  "status": "open",
+  "also_at": [],
+  "decide_by": "2026-12-18",
   "decide_rush_days": null
  },
  {
