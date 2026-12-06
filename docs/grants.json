@@ -46,13 +46,11 @@
   "decide_rush_days": null
  },
  {
-  "title": "令和8年熊本地震 熊本県南エリアにおける生活・生業・地域コミュニティの緊急復旧支援事業（休眠預金 2026年度緊急枠 実行団体公募）",
-  "provider": "特定非営利活動法人エティック（休眠預金の資金分配団体）",
-  "summary": "令和8年熊本地震で被害を受けた熊本県南エリアで、子どもの居場所づくり、地場農家や事業者の再建、住民交流拠点の運営や高齢者・外国人世帯への生活支援などに取り組む団体を支える資金です。事務局体制の強化や関係団体との課題解決の取り組みにも使えます。",
-  "deadline": "2026-12-21",
-  "deadline_note": "2026年12月21日17時締切。申請には公募説明会への参加または説明会動画の視聴と、個別相談会（申込は12月18日まで）への参加が必須です。",
   "amount_max_yen": 20000000,
   "amount_note": "平均1,500万円規模（1,000万円〜2,000万円程度の幅を想定）。採択予定は6団体。助成期間は契約日（2027年2月以降予定）から1年以内。",
+  "apply_url": "https://players-koubolist.kyuplat.com/result/565",
+  "deadline": "2026-12-21",
+  "deadline_note": "2026年12月21日17時締切。申請には公募説明会への参加または説明会動画の視聴と、個別相談会（申込は12月18日まで）への参加が必須です。",
   "eligible_types": [
    "任意団体",
    "NPO法人",
@@ -60,7 +58,25 @@
    "企業",
    "その他の地域団体"
   ],
+  "first_seen": "2026-11-30",
+  "fit_programs": [
+   "01",
+   "03",
+   "05"
+  ],
+  "fit_reason": "宇城市が対象地域に明記され、法人格の有無を問わないため任意団体のうきのわも応募でき、震災復興支援やTOYONO-VAの住民交流拠点づくりに直結します。ただし個別相談会への参加が必須で、規程類などの体制要件と1,000万円以上の事業規模への備えが必要なので、早めの相談申込が大切です。",
+  "fit_score": 88,
+  "is_grant_program": true,
+  "last_checked": "2026-11-30",
+  "program_key": "エティック|令和8年熊本地震 熊本県南エリアにおける生活・生業・地域コミュニティの緊急復旧支援事業",
+  "provider": "特定非営利活動法人エティック（休眠預金の資金分配団体）",
+  "public_ok": true,
   "region_scope": "熊本県",
+  "source_dedicated": true,
+  "source_id": "kyuplat-players-koubo",
+  "source_name": "休プラ 実行団体・支援対象団体の公募一覧",
+  "status": "open",
+  "summary": "令和8年熊本地震で被害を受けた熊本県南エリアで、子どもの居場所づくり、地場農家や事業者の再建、住民交流拠点の運営や高齢者・外国人世帯への生活支援などに取り組む団体を支える資金です。事務局体制の強化や関係団体との課題解決の取り組みにも使えます。",
   "themes": [
    "震災復興",
    "子どもの居場所",
@@ -68,24 +84,8 @@
    "生業再建",
    "多文化共生"
   ],
-  "fit_programs": [
-   "01",
-   "03",
-   "05"
-  ],
-  "fit_score": 88,
-  "fit_reason": "宇城市が対象地域に明記され、法人格の有無を問わないため任意団体のうきのわも応募でき、震災復興支援やTOYONO-VAの住民交流拠点づくりに直結します。ただし個別相談会への参加が必須で、規程類などの体制要件と1,000万円以上の事業規模への備えが必要なので、早めの相談申込が大切です。",
-  "apply_url": "https://players-koubolist.kyuplat.com/result/565",
-  "program_key": "エティック|令和8年熊本地震 熊本県南エリアにおける生活・生業・地域コミュニティの緊急復旧支援事業",
-  "is_grant_program": true,
+  "title": "令和8年熊本地震 熊本県南エリアにおける生活・生業・地域コミュニティの緊急復旧支援事業（休眠預金 2026年度緊急枠 実行団体公募）",
   "url": "https://players-koubolist.kyuplat.com/result/565",
-  "source_id": "kyuplat-players-koubo",
-  "source_name": "休プラ 実行団体・支援対象団体の公募一覧",
-  "source_dedicated": true,
-  "public_ok": true,
-  "first_seen": "2026-11-30",
-  "last_checked": "2026-11-30",
-  "status": "open",
   "also_at": [],
   "decide_by": "2026-12-03",
   "decide_rush_days": 21
@@ -387,6 +387,10 @@
    {
     "source_name": "中央共同募金会 助成情報",
     "url": "https://www.akaihane.or.jp/news/kikin/50586/"
+   },
+   {
+    "source_name": "熊本県共同募金会（赤い羽根くまもと）",
+    "url": "https://www.akaihane-kumamoto.jp/2026/11/17/4153/"
    }
   ],
   "decide_by": "2026-11-19",
@@ -435,50 +439,6 @@
   "decide_rush_days": null
  },
  {
-  "amount_max_yen": 1500000,
-  "amount_note": "1件150万円以内です。申請額100万円以上（総事業費125万円以上）の事業が対象です。",
-  "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2299",
-  "deadline": "2026-12-04",
-  "deadline_note": "申請期間は2026年11月16日（月）～12月4日（金）15:00 申請書データ必着です。郵送は当日消印有効です。",
-  "eligible_types": [
-   "任意団体",
-   "NPO法人",
-   "一般社団法人",
-   "社会福祉法人",
-   "その他の非営利団体"
-  ],
-  "first_seen": "2026-11-02",
-  "fit_programs": [
-   "05",
-   "03"
-  ],
-  "fit_reason": "法人格を問わない非営利団体が対象なので任意団体のうきのわも応募でき、竹を使った里山体験やTOYONO-VAでの子どもの居場所づくりは「子どもの健全育成」に当てはまります。ただし申請額が100万円以上と大きめで、宗教活動を目的としないことが条件のため、寺を拠点にしていても宗教色のない子ども向け事業として組み立てる必要があります。",
-  "fit_score": 55,
-  "is_grant_program": true,
-  "last_checked": "2026-11-02",
-  "program_key": "POSC|社会貢献活動支援のための助成",
-  "provider": "一般社団法人パチンコ・パチスロ社会貢献機構（POSC）",
-  "public_ok": true,
-  "region_scope": "全国",
-  "source_dedicated": true,
-  "source_id": "kumamoto-shakyo-grants",
-  "source_name": "熊本県社会福祉協議会 助成金情報",
-  "status": "open",
-  "summary": "パチンコ・パチスロ依存問題の予防と解決、子どもの居場所づくりや学習支援・情操教育など子どもの健全育成、全国規模の社会貢献事業に使える助成金です。2027年4月から2028年3月までの1年間に行う事業が対象です。",
-  "themes": [
-   "子どもの健全育成",
-   "子どもの居場所",
-   "学習支援",
-   "情操教育",
-   "依存問題"
-  ],
-  "title": "2027年度 POSC社会貢献活動支援のための助成",
-  "url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2299",
-  "also_at": [],
-  "decide_by": "2026-11-13",
-  "decide_rush_days": null
- },
- {
   "amount_max_yen": null,
   "amount_note": "",
   "apply_url": "https://www.jbf.ne.jp/wp-content/uploads/site211/files/pdf/shien/jyoseikin32.pdf",
@@ -514,50 +474,47 @@
   "decide_rush_days": null
  },
  {
-  "amount_max_yen": 500000,
-  "amount_note": "助成金の総額は200万円です。採択された団体は2027年10月頃の報告会への参加が必要です。",
-  "apply_url": "https://fields.canpan.info/grant/detail/2545",
-  "deadline": "2026-11-30",
-  "deadline_note": "郵送の場合は11月30日必着です。選考結果は2026年12月上旬に決まります。",
+  "title": "自然公園等保護基金（2027年度助成）",
+  "provider": "公益財団法人公益推進協会",
+  "summary": "国内の森林や里地里山の保全・整備、生き物の保護、被災地の自然環境の復興などに取り組む民間の非営利団体の活動を支える助成金です。2027年4月1日から2028年3月31日までに行う、団体が自ら企画する続けていける活動の経費に使えます。",
+  "deadline": "2027-02-02",
+  "deadline_note": "募集期間は2026年12月1日から2027年2月2日まで。WEBフォームで1次選考に応募し、通過した団体だけが2次選考の書類を出します。",
+  "amount_max_yen": 1000000,
+  "amount_note": "助成金の総額は3,000万円です。申請額が100万円を超える場合は、行政と協働することを示す書類が必要です。昨年度は54件の応募のうち13件が採択されました。",
   "eligible_types": [
-   "個人",
    "任意団体",
+   "NPO法人",
    "一般社団法人",
-   "公益社団法人",
-   "一般財団法人",
-   "公益財団法人",
-   "NPO法人"
+   "公益法人"
   ],
-  "first_seen": "2026-11-09",
+  "region_scope": "全国",
+  "themes": [
+   "里地里山",
+   "自然環境保全",
+   "被災地の復興",
+   "森林整備",
+   "生物多様性"
+  ],
   "fit_programs": [
    "05",
-   "03"
+   "01"
   ],
-  "fit_reason": "任意団体でも応募でき、竹を使った里山体験やTOYONO-VAでの多世代ワークショップとして企画すれば合います。ただし、中心となるのが30代以下の若者であることが条件なので、若い担当者が企画の主役になれるかどうか次第です。",
-  "fit_score": 45,
+  "fit_score": 55,
+  "fit_reason": "任意団体も応募できますが、メンバーが5人以上いること、会則があること、事業計画・予算・決算の書類がそろっていること、そして2年以上の活動実績があることが条件です。また、宗教法人や宗教に偏った団体は対象外なので、お寺を拠点にしていても市民団体として活動していることを示す必要があります。そのうえで、竹林の手入れなど里山を守る活動として組み立てれば里山体験の事業に合い、地震の被災地の自然を元に戻す活動として震災復興にもつなげられる可能性があります。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2555",
+  "program_key": "公益推進協会|自然公園等保護基金",
   "is_grant_program": true,
-  "last_checked": "2026-11-09",
-  "program_key": "みらいRITA|助成金",
-  "provider": "公益財団法人みらいRITA",
-  "public_ok": true,
-  "region_scope": "全国",
-  "source_dedicated": true,
+  "url": "https://fields.canpan.info/grant/detail/2555",
   "source_id": "canpan-grant",
   "source_name": "CANPAN 助成制度",
+  "source_dedicated": true,
+  "public_ok": true,
+  "first_seen": "2026-12-07",
+  "last_checked": "2026-12-07",
   "status": "open",
-  "summary": "「持続可能な社会と幸せな暮らし（ウェルビーイング）」を伝えるゲーム、アート、ワークショップ、物語・映像作品のアイデアづくりと実施に使える助成金です。自然体験や多世代を巻き込むワークショップなども対象です。",
-  "themes": [
-   "ウェルビーイング",
-   "SDGs",
-   "ワークショップ",
-   "自然体験",
-   "多世代"
-  ],
-  "title": "公益財団法人みらいRITA 第10回助成金募集（2026年度）",
-  "url": "https://fields.canpan.info/grant/detail/2545",
   "also_at": [],
-  "decide_by": "2026-11-12",
-  "decide_rush_days": 21
+  "decide_by": "2027-01-12",
+  "decide_rush_days": null
  },
  {
   "amount_max_yen": null,
@@ -846,6 +803,50 @@
   "decide_rush_days": null
  },
  {
+  "amount_max_yen": 1000000,
+  "amount_note": "年間6件程度、総額600万円の予定です。対象期間は2027年4月1日〜2028年3月31日です。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2554",
+  "deadline": "2027-01-08",
+  "deadline_note": "募集期間は2026年11月9日〜2027年1月8日で、メールで受け付けます。結果は2027年1月中に通知され、交付は2027年3月の予定です。",
+  "eligible_types": [
+   "個人",
+   "任意団体",
+   "NPO法人",
+   "一般社団法人",
+   "法人"
+  ],
+  "first_seen": "2026-11-30",
+  "fit_programs": [
+   "01",
+   "03"
+  ],
+  "fit_reason": "法人格を問わないため、任意団体のうきのわも応募できます。ただし対象は心の困りごとを抱える人への直接の支援に限られるため、震災後の心のケアや相談、TOYONO-VAを社会参加の場として使う事業に組み立て直せば検討できる程度の関わりです。",
+  "fit_score": 35,
+  "is_grant_program": true,
+  "last_checked": "2026-11-30",
+  "program_key": "なごみ平和財団|支援活動助成金",
+  "provider": "なごみ平和財団",
+  "public_ok": true,
+  "region_scope": "全国",
+  "source_dedicated": true,
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "status": "open",
+  "summary": "心の困りごとなどで、暮らし・学び・仕事・社会参加に支えが必要な人を直接支える民間の活動に使える助成金です。生活支援、教育支援、就労支援、社会参加支援の事業やプロジェクトが対象です。",
+  "themes": [
+   "精神的な困難",
+   "生活支援",
+   "就労支援",
+   "社会参加",
+   "教育支援"
+  ],
+  "title": "なごみ平和財団2026年度支援活動助成金",
+  "url": "https://fields.canpan.info/grant/detail/2554",
+  "also_at": [],
+  "decide_by": "2026-12-18",
+  "decide_rush_days": null
+ },
+ {
   "amount_max_yen": null,
   "amount_note": "",
   "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/206/",
@@ -919,47 +920,6 @@
   "decide_rush_days": null
  },
  {
-  "amount_max_yen": 1000000,
-  "amount_note": "障がい者福祉助成金は上限100万円で、10〜20件程度です。障がい者給料増額支援助成金は50万円〜500万円で、30件程度です。給料増額支援は就労支援事業所などに限られ、自己負担10%以上が必要です。",
-  "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=1922",
-  "deadline": "2026-11-30",
-  "deadline_note": "応募期間は2026年10月1日〜11月30日です（当日18時まで入力できます）。対象は2027年4月以降に始まる事業です。",
-  "eligible_types": [
-   "任意団体",
-   "ボランティア団体",
-   "サークル",
-   "福祉事業所・施設"
-  ],
-  "first_seen": "2026-10-01",
-  "fit_programs": [
-   "05",
-   "03"
-  ],
-  "fit_reason": "障がい者福祉助成金は任意団体でも応募できますが、2025年4月から1年以上の活動実績が必要で、障がいのある方の幸せにつながる事業であることが条件です。うきのわの事業は障がい福祉が主な目的ではないため、里山体験や地域拠点の催しを障がいのある方向けに組み立てる場合に限って関連する、弱いつながりにとどまります。",
-  "fit_score": 35,
-  "is_grant_program": true,
-  "last_checked": "2026-10-01",
-  "provider": "公益財団法人ヤマト福祉財団",
-  "public_ok": true,
-  "region_scope": "全国",
-  "source_id": "kumamoto-shakyo-grants",
-  "source_name": "熊本県社会福祉協議会 助成金情報",
-  "status": "open",
-  "summary": "障がいのある方の給料を増やす事業の設備購入費と、障がいのある方の幸せにつながる会議・講演会、ボランティア活動、スポーツ・文化活動、調査・出版などの費用を助成します。障がい者福祉助成金は、福祉事業所に限らずボランティア団体やサークルも応募できます。",
-  "themes": [
-   "障がい者福祉",
-   "ボランティア活動",
-   "文化活動",
-   "スポーツ活動",
-   "講演会"
-  ],
-  "title": "公益財団法人ヤマト福祉財団 2027年度助成金（障がい者給料増額支援助成金・障がい者福祉助成金）",
-  "url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=1922",
-  "also_at": [],
-  "decide_by": "2026-11-09",
-  "decide_rush_days": null
- },
- {
   "amount_max_yen": null,
   "amount_note": "",
   "apply_url": "https://www.janpia.or.jp/news/janpia/notice/news_20260731_01.html",
@@ -992,50 +952,6 @@
   "url": "https://www.janpia.or.jp/news/janpia/notice/news_20260731_01.html",
   "also_at": [],
   "decide_by": null,
-  "decide_rush_days": null
- },
- {
-  "title": "なごみ平和財団2026年度支援活動助成金",
-  "provider": "なごみ平和財団",
-  "summary": "心の困りごとなどで、暮らし・学び・仕事・社会参加に支えが必要な人を直接支える民間の活動に使える助成金です。生活支援、教育支援、就労支援、社会参加支援の事業やプロジェクトが対象です。",
-  "deadline": "2027-01-08",
-  "deadline_note": "募集期間は2026年11月9日〜2027年1月8日で、メールで受け付けます。結果は2027年1月中に通知され、交付は2027年3月の予定です。",
-  "amount_max_yen": 1000000,
-  "amount_note": "年間6件程度、総額600万円の予定です。対象期間は2027年4月1日〜2028年3月31日です。",
-  "eligible_types": [
-   "個人",
-   "任意団体",
-   "NPO法人",
-   "一般社団法人",
-   "法人"
-  ],
-  "region_scope": "全国",
-  "themes": [
-   "精神的な困難",
-   "生活支援",
-   "就労支援",
-   "社会参加",
-   "教育支援"
-  ],
-  "fit_programs": [
-   "01",
-   "03"
-  ],
-  "fit_score": 35,
-  "fit_reason": "法人格を問わないため、任意団体のうきのわも応募できます。ただし対象は心の困りごとを抱える人への直接の支援に限られるため、震災後の心のケアや相談、TOYONO-VAを社会参加の場として使う事業に組み立て直せば検討できる程度の関わりです。",
-  "apply_url": "https://fields.canpan.info/grant/detail/2554",
-  "program_key": "なごみ平和財団|支援活動助成金",
-  "is_grant_program": true,
-  "url": "https://fields.canpan.info/grant/detail/2554",
-  "source_id": "canpan-grant",
-  "source_name": "CANPAN 助成制度",
-  "source_dedicated": true,
-  "public_ok": true,
-  "first_seen": "2026-11-30",
-  "last_checked": "2026-11-30",
-  "status": "open",
-  "also_at": [],
-  "decide_by": "2026-12-18",
   "decide_rush_days": null
  },
  {
