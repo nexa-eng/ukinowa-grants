@@ -132,6 +132,51 @@
   "decide_rush_days": null
  },
  {
+  "title": "2026年度災害復興支援助成（生活再建支援・令和8年熊本地震）",
+  "provider": "日本財団",
+  "summary": "令和8年熊本地震で被災された方々の孤立を防ぎ、中長期的な生活再建と地域が主体となった復興を進める活動の資金を助成します。熊本県内に拠点を置き、地域に密着して活動する非営利団体が対象です。",
+  "deadline": null,
+  "deadline_note": "申請期限や日程は日本財団ホームページで確認が必要です（このページには記載がありません）",
+  "amount_max_yen": null,
+  "amount_note": "助成金額は日本財団ホームページで確認が必要です",
+  "eligible_types": [
+   "非営利団体（NPO法人等）",
+   "ボランティア団体等"
+  ],
+  "region_scope": "熊本県",
+  "themes": [
+   "災害",
+   "復興",
+   "被災者支援",
+   "生活再建",
+   "孤立防止"
+  ],
+  "fit_programs": [
+   "01"
+  ],
+  "fit_score": 78,
+  "fit_reason": "熊本県内で令和8年熊本地震の被災者を支えるうきのわの震災復興支援に直接つながる助成です。対象は「NPO法人等」の非営利団体と書かれており、日本財団の案内名に「ボランティア団体等」とあるため任意団体も応募できる見込みですが、締切・金額とあわせて日本財団のページで確認が必要です。",
+  "apply_url": "https://www.pref.kumamoto.jp/soshiki/56/285901.html",
+  "program_key": "日本財団|災害復興支援助成（生活再建支援・令和8年熊本地震）",
+  "is_grant_program": true,
+  "url": "https://www.pref.kumamoto.jp/soshiki/56/285901.html",
+  "source_id": "pref-kumamoto-news",
+  "source_name": "熊本県 新着情報",
+  "source_dedicated": false,
+  "public_ok": true,
+  "first_seen": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "status": "open",
+  "also_at": [
+   {
+    "source_name": "くまもと県民交流館パレア",
+    "url": "https://www.parea.pref.kumamoto.jp/2026/12/08/%e6%97%a5%e6%9c%ac%e8%b2%a1%e5%9b%a3%e3%81%ab%e3%82%88%e3%82%8b%e3%80%8c-2026%e5%b9%b4%e5%ba%a6%e7%81%bd%e5%ae%b3%e5%be%a9%e8%88%88%e6%94%af%e6%8f%b4%e5%8a%a9%e6%88%90%ef%bc%88%e7%94%9f%e6%b4%bb/"
+   }
+  ],
+  "decide_by": null,
+  "decide_rush_days": null
+ },
+ {
   "amount_max_yen": 800000,
   "amount_note": "1年だけの助成は上限80万円と上限20万円の2コースがあります。複数年の助成は年20万円まで、最長3年間（2029年3月31日まで）です。複数年の助成と1年だけの20万円コースは同時に応募できます。助成総額の目標は600万円程度です。",
   "apply_url": "https://fields.canpan.info/grant/detail/2352",
@@ -221,51 +266,6 @@
   "decide_rush_days": null
  },
  {
-  "amount_max_yen": 3000000,
-  "amount_note": "1団体あたり最大300万円で、10団体に助成します（総額3,000万円）。助成金は対象となる事業活動にだけ使えます。昨年度は265件の応募に対して10件の採択でした。",
-  "apply_url": "https://fields.canpan.info/grant/detail/2539",
-  "deadline": "2026-12-11",
-  "deadline_note": "募集期間は2026年11月2日～12月11日です。2026年11月18日13:00～14:00にオンライン説明会があります。決定は2027年3月予定です。",
-  "eligible_types": [
-   "個人",
-   "任意団体",
-   "NPO法人",
-   "一般社団法人",
-   "企業"
-  ],
-  "first_seen": "2026-11-09",
-  "fit_programs": [
-   "01",
-   "03",
-   "05"
-  ],
-  "fit_reason": "法人格の有無を問わないため任意団体のうきのわも応募でき、「災害等の支援」「子ども支援」「文化の保全と伝承」の分野が震災復興支援や竹を使った里山体験、地域拠点づくりに合います。ただし採択は10団体と狭き門で、提出書類に定款や登記の証明書が挙がっているため、任意団体の場合に何を出せばよいか事前に問い合わせが必要です。",
-  "fit_score": 70,
-  "is_grant_program": true,
-  "last_checked": "2026-11-09",
-  "program_key": "Soil|SoilxMUFG",
-  "provider": "Soil（三菱ＵＦＪフィナンシャル・グループの寄付金を一部原資として実施）",
-  "public_ok": true,
-  "region_scope": "全国",
-  "source_dedicated": true,
-  "source_id": "canpan-grant",
-  "source_name": "CANPAN 助成制度",
-  "status": "open",
-  "summary": "「儲からない」けれど「意義がある」社会課題解決の活動に取り組む、立ち上げ期の個人・団体を支えるための助成金です。資金のほか、必要に応じて事業の相談や人のつながりづくりの支援も受けられます。",
-  "themes": [
-   "災害支援",
-   "子ども支援",
-   "文化の保全と伝承",
-   "環境保全",
-   "社会課題解決"
-  ],
-  "title": "SoilxMUFG（2026年度）",
-  "url": "https://fields.canpan.info/grant/detail/2539",
-  "also_at": [],
-  "decide_by": "2026-11-20",
-  "decide_rush_days": null
- },
- {
   "amount_max_yen": null,
   "amount_note": "本文に金額の記載はありません。",
   "apply_url": "https://www.akaihane.or.jp/josei/",
@@ -345,97 +345,46 @@
   "decide_rush_days": null
  },
  {
-  "amount_max_yen": 10000000,
-  "amount_note": "1年あたり上限1,000万円です。助成総額は年間6,000万円の予定です。2027年4月から最長3年間（単年・2年・3年から選択）で、毎年度続けるかどうかの審査があります。",
-  "apply_url": "https://www.akaihane.or.jp/subsidies/sub-kikin/50818/",
-  "deadline": "2026-12-10",
-  "deadline_note": "2026年12月10日（木）23時59分まで。web応募フォーム「e応募」のみで受付し、事前の団体登録が必要です（締切の1週間前までの登録を推奨）。オンライン説明会は11月24日・27日です。",
+  "amount_max_yen": 1000000,
+  "amount_note": "助成金の総額は3,000万円です。申請額が100万円を超える場合は、行政と協働することを示す書類が必要です。昨年度は54件の応募のうち13件が採択されました。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2555",
+  "deadline": "2027-02-02",
+  "deadline_note": "募集期間は2026年12月1日から2027年2月2日まで。WEBフォームで1次選考に応募し、通過した団体だけが2次選考の書類を出します。",
   "eligible_types": [
    "任意団体",
    "NPO法人",
    "一般社団法人",
-   "社会福祉法人"
+   "公益法人"
   ],
-  "first_seen": "2026-10-26",
+  "first_seen": "2026-12-07",
   "fit_programs": [
-   "01",
-   "02"
-  ],
-  "fit_reason": "法人格がなくても非営利団体なら応募でき、震災で困っている人への支援や寺を拠点にした見守りは対象になりえます。ただし全国のお手本になるような新しい取り組みであることや他団体との連携が強く求められ、2025年度の事業報告や決算書類も必要なため、条件次第です。",
-  "fit_score": 58,
-  "is_grant_program": true,
-  "last_checked": "2026-11-16",
-  "program_key": "中央共同募金会|赤い羽根福祉基金事業助成",
-  "provider": "社会福祉法人中央共同募金会",
-  "public_ok": true,
-  "region_scope": "全国",
-  "source_dedicated": true,
-  "source_id": "akaihane-subsidies",
-  "source_name": "中央共同募金会 助成情報",
-  "status": "open",
-  "summary": "公的な制度やサービスでは対応できない福祉の課題に取り組む、先駆けとなる活動に使える助成です。生活に困っている人や生きづらさを抱える人への直接の支援、支援のためのつながりづくり、調査に使えます。",
-  "themes": [
-   "福祉",
-   "生活困難者支援",
-   "被災者支援",
-   "ネットワークづくり",
-   "調査研究"
-  ],
-  "title": "赤い羽根福祉基金 2027年度事業助成",
-  "url": "https://www.akaihane.or.jp/subsidies/sub-kikin/50818/",
-  "also_at": [
-   {
-    "source_name": "中央共同募金会 助成情報",
-    "url": "https://www.akaihane.or.jp/news/kikin/50586/"
-   },
-   {
-    "source_name": "熊本県共同募金会（赤い羽根くまもと）",
-    "url": "https://www.akaihane-kumamoto.jp/2026/11/17/4153/"
-   }
-  ],
-  "decide_by": "2026-11-19",
-  "decide_rush_days": null
- },
- {
-  "amount_max_yen": 600000,
-  "amount_note": "1活動あたり12万円が上限です。1活動が複数のイベントでできている場合は1イベントあたり12万円、合計60万円が上限です。申請は1団体につき1活動に限られ、減額されることがあります。",
-  "apply_url": "https://fields.canpan.info/grant/detail/2455",
-  "deadline": "2026-12-11",
-  "deadline_note": "募集期間は2026年10月13日〜12月11日です。結果の通知は2027年3月末の予定です。助成期間は最長3年度で、2年度目以降は毎年申請し直します。",
-  "eligible_types": [
-   "NPO法人",
-   "任意団体",
-   "一般社団法人",
-   "非営利団体"
-  ],
-  "first_seen": "2026-11-16",
-  "fit_programs": [
+   "05",
    "01"
   ],
-  "fit_reason": "任意団体も応募でき、熊本地震の被災者や高齢者向けに、住まいの再建やローン、支援金などのお金の相談会を開く形なら震災復興支援の相談活動に合います。ただし金融相談や金融教育が中心の助成なので、専門家との協力体制をつくれるかどうかが条件になります。",
+  "fit_reason": "任意団体も応募できますが、メンバーが5人以上いること、会則があること、事業計画・予算・決算の書類がそろっていること、そして2年以上の活動実績があることが条件です。また、宗教法人や宗教に偏った団体は対象外なので、お寺を拠点にしていても市民団体として活動していることを示す必要があります。そのうえで、竹林の手入れなど里山を守る活動として組み立てれば里山体験の事業に合い、地震の被災地の自然を元に戻す活動として震災復興にもつなげられる可能性があります。",
   "fit_score": 55,
   "is_grant_program": true,
-  "last_checked": "2026-11-16",
-  "program_key": "ゆうちょ財団|金融相談等活動助成",
-  "provider": "一般財団法人ゆうちょ財団",
+  "last_checked": "2026-12-07",
+  "program_key": "公益推進協会|自然公園等保護基金",
+  "provider": "公益財団法人公益推進協会",
   "public_ok": true,
   "region_scope": "全国",
   "source_dedicated": true,
   "source_id": "canpan-grant",
   "source_name": "CANPAN 助成制度",
   "status": "open",
-  "summary": "高齢者や大きな災害の被災者、障がいのある人などに向けた金融相談会や、お金の知識を広める活動にかかる費用の一部を助成します。対象は2027年4月から2028年3月までに行う、収益を目的としない活動です。",
+  "summary": "国内の森林や里地里山の保全・整備、生き物の保護、被災地の自然環境の復興などに取り組む民間の非営利団体の活動を支える助成金です。2027年4月1日から2028年3月31日までに行う、団体が自ら企画する続けていける活動の経費に使えます。",
   "themes": [
-   "金融相談",
-   "被災者支援",
-   "高齢者",
-   "障がい者",
-   "金融教育"
+   "里地里山",
+   "自然環境保全",
+   "被災地の復興",
+   "森林整備",
+   "生物多様性"
   ],
-  "title": "2027年度 金融相談等活動助成 追加募集",
-  "url": "https://fields.canpan.info/grant/detail/2455",
+  "title": "自然公園等保護基金（2027年度助成）",
+  "url": "https://fields.canpan.info/grant/detail/2555",
   "also_at": [],
-  "decide_by": "2026-11-20",
+  "decide_by": "2027-01-12",
   "decide_rush_days": null
  },
  {
@@ -471,49 +420,6 @@
   "url": "https://www.jbf.ne.jp/wp-content/uploads/site211/files/pdf/shien/jyoseikin32.pdf",
   "also_at": [],
   "decide_by": null,
-  "decide_rush_days": null
- },
- {
-  "title": "自然公園等保護基金（2027年度助成）",
-  "provider": "公益財団法人公益推進協会",
-  "summary": "国内の森林や里地里山の保全・整備、生き物の保護、被災地の自然環境の復興などに取り組む民間の非営利団体の活動を支える助成金です。2027年4月1日から2028年3月31日までに行う、団体が自ら企画する続けていける活動の経費に使えます。",
-  "deadline": "2027-02-02",
-  "deadline_note": "募集期間は2026年12月1日から2027年2月2日まで。WEBフォームで1次選考に応募し、通過した団体だけが2次選考の書類を出します。",
-  "amount_max_yen": 1000000,
-  "amount_note": "助成金の総額は3,000万円です。申請額が100万円を超える場合は、行政と協働することを示す書類が必要です。昨年度は54件の応募のうち13件が採択されました。",
-  "eligible_types": [
-   "任意団体",
-   "NPO法人",
-   "一般社団法人",
-   "公益法人"
-  ],
-  "region_scope": "全国",
-  "themes": [
-   "里地里山",
-   "自然環境保全",
-   "被災地の復興",
-   "森林整備",
-   "生物多様性"
-  ],
-  "fit_programs": [
-   "05",
-   "01"
-  ],
-  "fit_score": 55,
-  "fit_reason": "任意団体も応募できますが、メンバーが5人以上いること、会則があること、事業計画・予算・決算の書類がそろっていること、そして2年以上の活動実績があることが条件です。また、宗教法人や宗教に偏った団体は対象外なので、お寺を拠点にしていても市民団体として活動していることを示す必要があります。そのうえで、竹林の手入れなど里山を守る活動として組み立てれば里山体験の事業に合い、地震の被災地の自然を元に戻す活動として震災復興にもつなげられる可能性があります。",
-  "apply_url": "https://fields.canpan.info/grant/detail/2555",
-  "program_key": "公益推進協会|自然公園等保護基金",
-  "is_grant_program": true,
-  "url": "https://fields.canpan.info/grant/detail/2555",
-  "source_id": "canpan-grant",
-  "source_name": "CANPAN 助成制度",
-  "source_dedicated": true,
-  "public_ok": true,
-  "first_seen": "2026-12-07",
-  "last_checked": "2026-12-07",
-  "status": "open",
-  "also_at": [],
-  "decide_by": "2027-01-12",
   "decide_rush_days": null
  },
  {
@@ -955,6 +861,54 @@
   "decide_rush_days": null
  },
  {
+  "title": "令和8(2026)年度下期 一般助成（東日本） 障害児・者（含む難病）に対する支援活動への助成募集 ※熊本地震復興支援枠あり",
+  "provider": "洲崎福祉財団",
+  "summary": "障害のある子どもや大人（難病の方を含む）の自立と暮らしの向上のための活動に使える助成金です。福祉車両や一般車両、物品の購入、施設の工事などが対象で、熊本県の団体向けに2026年熊本地震の復興支援枠があります。",
+  "deadline": "2027-02-13",
+  "deadline_note": "受付期間は2027年1月5日〜2月13日（消印有効）。郵送で申請します。事業期間は2027年6月1日〜11月30日です。",
+  "amount_max_yen": 4000000,
+  "amount_note": "1件あたりの上限は、福祉車両400万円、一般車両250万円、施設工事300万円、物品購入200万円、その他200万円です。下限はいずれも10万円です。半期の予算総額は5,000万円で、申請額から減らされることがあります。",
+  "eligible_types": [
+   "一般社団法人（非営利型）",
+   "一般財団法人",
+   "公益社団法人",
+   "公益財団法人",
+   "社会福祉法人",
+   "NPO法人",
+   "認定NPO法人",
+   "任意団体（条件付き）",
+   "難病患者会"
+  ],
+  "region_scope": "熊本県",
+  "themes": [
+   "障害児・者",
+   "難病",
+   "福祉",
+   "震災復興",
+   "生活再建"
+  ],
+  "fit_programs": [
+   "01",
+   "03"
+  ],
+  "fit_score": 35,
+  "fit_reason": "熊本県の団体は熊本地震の復興支援枠で応募できます。任意団体は「3年以上の活動実績」と「2年以内に法人を設立する準備」の両方が必要で、さらに障害のある方の支援が中心の事業でなければならないため、うきのわの今の活動とはつながりが弱いです。また、宗教に偏る団体や事業は対象外とされているので、お寺を拠点にしていることをどう説明するかにも注意が必要です。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2562",
+  "program_key": "洲崎福祉財団|一般助成",
+  "is_grant_program": true,
+  "url": "https://fields.canpan.info/grant/detail/2562",
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "source_dedicated": true,
+  "public_ok": true,
+  "first_seen": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "status": "open",
+  "also_at": [],
+  "decide_by": "2027-01-23",
+  "decide_rush_days": null
+ },
+ {
   "amount_max_yen": 500000,
   "amount_note": "1件につき50万円までです（総額250万円）",
   "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2310",
@@ -1029,6 +983,49 @@
   "url": "https://www.janpia.or.jp/dormant-deposits/po/",
   "also_at": [],
   "decide_by": null,
+  "decide_rush_days": null
+ },
+ {
+  "title": "令和8年度「篠原欣子記念財団こども食堂応援プログラム」",
+  "provider": "社会福祉法人熊本県共同募金会（原資：一般財団法人篠原欣子記念財団、赤い羽根福祉基金助成）",
+  "summary": "こども食堂で、ふだんの運営費ではまかなえないイベントの開催、大型備品の購入、ネットワークづくりや啓発、学習支援など新しい取り組みにかかる費用を助成します。食材費や賃料などの通常経費だけの申請や人件費は対象外です。",
+  "deadline": "2027-01-15",
+  "deadline_note": "必着。郵送またはメールで提出します。結果の公表と送金は2月中の予定です。対象期間は2026年4月1日〜2027年3月31日で、さかのぼって対象になります。",
+  "amount_max_yen": 150000,
+  "amount_note": "1件あたり上限15万円です。熊本県内の助成枠は合計45万円で、減額される場合があります。",
+  "eligible_types": [
+   "任意団体",
+   "ボランティア団体",
+   "NPO法人",
+   "法人格不問"
+  ],
+  "region_scope": "熊本県",
+  "themes": [
+   "こども食堂",
+   "子ども",
+   "居場所",
+   "学習支援",
+   "地域福祉"
+  ],
+  "fit_programs": [
+   "03",
+   "05"
+  ],
+  "fit_score": 30,
+  "fit_reason": "法人格を問わないため任意団体でも応募できますが、こども食堂を6か月以上続けている団体が対象で、うきのわは現在こども食堂を運営していないため、そのままでは応募が難しいです。また、特定の宗教を広めることを目的とする団体は対象外のため、寺を拠点にしていても宗教を広める団体ではないことを説明する必要があります。",
+  "apply_url": "https://www.akaihane-kumamoto.jp/2026/12/11/4169/",
+  "program_key": "熊本県共同募金会|篠原欣子記念財団こども食堂応援プログラム",
+  "is_grant_program": true,
+  "url": "https://www.akaihane-kumamoto.jp/2026/12/11/4169/",
+  "source_id": "akaihane-kumamoto",
+  "source_name": "熊本県共同募金会（赤い羽根くまもと）",
+  "source_dedicated": false,
+  "public_ok": true,
+  "first_seen": "2026-12-14",
+  "last_checked": "2026-12-14",
+  "status": "open",
+  "also_at": [],
+  "decide_by": "2026-12-25",
   "decide_rush_days": null
  }
 ]
