@@ -132,18 +132,32 @@
   "decide_rush_days": null
  },
  {
-  "title": "2026年度災害復興支援助成（生活再建支援・令和8年熊本地震）",
-  "provider": "日本財団",
-  "summary": "令和8年熊本地震で被災された方々の孤立を防ぎ、中長期的な生活再建と地域が主体となった復興を進める活動の資金を助成します。熊本県内に拠点を置き、地域に密着して活動する非営利団体が対象です。",
-  "deadline": null,
-  "deadline_note": "申請期限や日程は日本財団ホームページで確認が必要です（このページには記載がありません）",
   "amount_max_yen": null,
   "amount_note": "助成金額は日本財団ホームページで確認が必要です",
+  "apply_url": "https://www.pref.kumamoto.jp/soshiki/56/285901.html",
+  "deadline": null,
+  "deadline_note": "申請期限や日程は日本財団ホームページで確認が必要です（このページには記載がありません）",
   "eligible_types": [
    "非営利団体（NPO法人等）",
    "ボランティア団体等"
   ],
+  "first_seen": "2026-12-14",
+  "fit_programs": [
+   "01"
+  ],
+  "fit_reason": "熊本県内で令和8年熊本地震の被災者を支えるうきのわの震災復興支援に直接つながる助成です。対象は「NPO法人等」の非営利団体と書かれており、日本財団の案内名に「ボランティア団体等」とあるため任意団体も応募できる見込みですが、締切・金額とあわせて日本財団のページで確認が必要です。",
+  "fit_score": 78,
+  "is_grant_program": true,
+  "last_checked": "2026-12-14",
+  "program_key": "日本財団|災害復興支援助成（生活再建支援・令和8年熊本地震）",
+  "provider": "日本財団",
+  "public_ok": true,
   "region_scope": "熊本県",
+  "source_dedicated": false,
+  "source_id": "pref-kumamoto-news",
+  "source_name": "熊本県 新着情報",
+  "status": "open",
+  "summary": "令和8年熊本地震で被災された方々の孤立を防ぎ、中長期的な生活再建と地域が主体となった復興を進める活動の資金を助成します。熊本県内に拠点を置き、地域に密着して活動する非営利団体が対象です。",
   "themes": [
    "災害",
    "復興",
@@ -151,22 +165,8 @@
    "生活再建",
    "孤立防止"
   ],
-  "fit_programs": [
-   "01"
-  ],
-  "fit_score": 78,
-  "fit_reason": "熊本県内で令和8年熊本地震の被災者を支えるうきのわの震災復興支援に直接つながる助成です。対象は「NPO法人等」の非営利団体と書かれており、日本財団の案内名に「ボランティア団体等」とあるため任意団体も応募できる見込みですが、締切・金額とあわせて日本財団のページで確認が必要です。",
-  "apply_url": "https://www.pref.kumamoto.jp/soshiki/56/285901.html",
-  "program_key": "日本財団|災害復興支援助成（生活再建支援・令和8年熊本地震）",
-  "is_grant_program": true,
+  "title": "2026年度災害復興支援助成（生活再建支援・令和8年熊本地震）",
   "url": "https://www.pref.kumamoto.jp/soshiki/56/285901.html",
-  "source_id": "pref-kumamoto-news",
-  "source_name": "熊本県 新着情報",
-  "source_dedicated": false,
-  "public_ok": true,
-  "first_seen": "2026-12-14",
-  "last_checked": "2026-12-14",
-  "status": "open",
   "also_at": [
    {
     "source_name": "くまもと県民交流館パレア",
@@ -419,6 +419,98 @@
   "title": "第32次災害救援活動助成金",
   "url": "https://www.jbf.ne.jp/wp-content/uploads/site211/files/pdf/shien/jyoseikin32.pdf",
   "also_at": [],
+  "decide_by": null,
+  "decide_rush_days": null
+ },
+ {
+  "title": "ファミリーマート＆むすびえ こども食堂スタート応援助成プログラム 2026年度冬期",
+  "provider": "全国こども食堂支援センター・むすびえ（ファミリーマート夢の掛け橋募金をもとに実施）",
+  "summary": "こども食堂を新しく始めるときの準備や、開設初日の運営にかかる費用（食品、食器などの消耗品、鍋や炊飯器などの備品、チラシ印刷、ボランティア保険）を助成します。2026年12月1日から2027年3月31日までに1回目のこども食堂を開く団体が対象です。",
+  "deadline": "2026-12-28",
+  "deadline_note": "冬期の募集期間は2026年11月2日10時から12月28日15時までです。申請は「むすびえ申請マイページ」からのみで、マイページ未登録の場合は事前登録が必要です。採択通知は2027年1月29日頃、報告書の提出期限は2027年4月15日、助成",
+  "amount_max_yen": 50000,
+  "amount_note": "1団体あたり上限5万円です。採択予定数は2026年度の春期・夏期・冬期合計で250団体です。備品は鍋、フライパン、炊飯器、電子レンジ、ホットプレートの5品目に限られます。希望する採択団体には、おむすびの具の瓶詰めが贈られます。",
+  "eligible_types": [
+   "任意団体",
+   "NPO法人",
+   "一般社団法人",
+   "社会福祉法人",
+   "その他の団体"
+  ],
+  "region_scope": "全国",
+  "themes": [
+   "こども食堂",
+   "子ども",
+   "居場所",
+   "地域",
+   "食"
+  ],
+  "fit_programs": [
+   "03",
+   "01"
+  ],
+  "fit_score": 55,
+  "fit_reason": "法人格の有無を問わないため、任意団体のうきのわも応募できます。TOYONO-VAのカフェや寺を会場に、子どもと地域の人が集まる居場所として新しくこども食堂を始めるなら合いますが、3月末までに1回目を開く準備が必要で、締切まで残り7日と短く、金額も小さいため条件次第です。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2566",
+  "program_key": "むすびえ|ファミリーマート＆むすびえ こども食堂スタート応援助成プログラム",
+  "is_grant_program": true,
+  "url": "https://fields.canpan.info/grant/detail/2566",
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "source_dedicated": true,
+  "public_ok": true,
+  "first_seen": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "open",
+  "also_at": [],
+  "decide_by": "2026-12-24",
+  "decide_rush_days": 7
+ },
+ {
+  "title": "ふるさとくまもと応援寄附金（NPO等支援分）登録団体の募集（令和8年度）",
+  "provider": "熊本県（環境生活部 男女参画・協働推進課）",
+  "summary": "県のふるさと納税（ふるさとくまもと応援寄附金）を使って、県内で地域の課題に取り組むNPO等の活動資金集めを支える制度です。登録した団体は、この仕組みを通じて活動資金を集めることができます。",
+  "deadline": null,
+  "deadline_note": "現在は年間を通して随時受付中です。定期募集は毎年度5月から6月にかけての約1か月間です。",
+  "amount_max_yen": null,
+  "amount_note": "金額の上限はページに書かれていません。集まる寄附の額によって変わる仕組みと考えられます。",
+  "eligible_types": [
+   "NPO等（詳しい応募要件は募集要項PDFの2〜3ページ）"
+  ],
+  "region_scope": "熊本県",
+  "themes": [
+   "地域課題解決",
+   "公益活動",
+   "NPO支援",
+   "ふるさと納税",
+   "活動資金"
+  ],
+  "fit_programs": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05"
+  ],
+  "fit_score": 50,
+  "fit_reason": "熊本県内で公益的な活動をする団体向けで、うきのわの震災復興や地域拠点づくりなど、どの事業の資金集めにも使える可能性があります。ただし、応募要件やお金の管理に関する審査基準は募集要項PDFでしか確認できず、任意団体のままで応募できるかは分からないため、条件次第です。",
+  "apply_url": "https://www.pref.kumamoto.jp/soshiki/56/235146.html",
+  "program_key": "熊本県|ふるさとくまもと応援寄附金（NPO等支援分）",
+  "is_grant_program": true,
+  "url": "https://www.pref.kumamoto.jp/soshiki/56/235146.html",
+  "source_id": "pref-kumamoto-news",
+  "source_name": "熊本県 新着情報",
+  "source_dedicated": false,
+  "public_ok": true,
+  "first_seen": "2026-12-21",
+  "last_checked": "2026-12-21",
+  "status": "open",
+  "also_at": [
+   {
+    "source_name": "くまもと県民交流館パレア",
+    "url": "https://www.parea.pref.kumamoto.jp/2026/12/15/%e3%81%b5%e3%82%8b%e3%81%95%e3%81%a8%e3%81%8f%e3%81%be%e3%82%82%e3%81%a8%e5%bf%9c%e6%8f%b4%e5%af%84%e9%99%84%e9%87%91%ef%bc%88%ef%bd%8e%ef%bd%90%ef%bd%8f%e7%ad%89%e6%94%af%e6%8f%b4%e5%88%86%ef%bc%89/"
+   }
+  ],
   "decide_by": null,
   "decide_rush_days": null
  },
@@ -753,6 +845,54 @@
   "decide_rush_days": null
  },
  {
+  "amount_max_yen": 4000000,
+  "amount_note": "1件あたりの上限は、福祉車両400万円、一般車両250万円、施設工事300万円、物品購入200万円、その他200万円です。下限はいずれも10万円です。半期の予算総額は5,000万円で、申請額から減らされることがあります。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2562",
+  "deadline": "2027-02-13",
+  "deadline_note": "受付期間は2027年1月5日〜2月13日（消印有効）。郵送で申請します。事業期間は2027年6月1日〜11月30日です。",
+  "eligible_types": [
+   "一般社団法人（非営利型）",
+   "一般財団法人",
+   "公益社団法人",
+   "公益財団法人",
+   "社会福祉法人",
+   "NPO法人",
+   "認定NPO法人",
+   "任意団体（条件付き）",
+   "難病患者会"
+  ],
+  "first_seen": "2026-12-14",
+  "fit_programs": [
+   "01",
+   "03"
+  ],
+  "fit_reason": "熊本県の団体は熊本地震の復興支援枠で応募できます。任意団体は「3年以上の活動実績」と「2年以内に法人を設立する準備」の両方が必要で、さらに障害のある方の支援が中心の事業でなければならないため、うきのわの今の活動とはつながりが弱いです。また、宗教に偏る団体や事業は対象外とされているので、お寺を拠点にしていることをどう説明するかにも注意が必要です。",
+  "fit_score": 35,
+  "is_grant_program": true,
+  "last_checked": "2026-12-14",
+  "program_key": "洲崎福祉財団|一般助成",
+  "provider": "洲崎福祉財団",
+  "public_ok": true,
+  "region_scope": "熊本県",
+  "source_dedicated": true,
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "status": "open",
+  "summary": "障害のある子どもや大人（難病の方を含む）の自立と暮らしの向上のための活動に使える助成金です。福祉車両や一般車両、物品の購入、施設の工事などが対象で、熊本県の団体向けに2026年熊本地震の復興支援枠があります。",
+  "themes": [
+   "障害児・者",
+   "難病",
+   "福祉",
+   "震災復興",
+   "生活再建"
+  ],
+  "title": "令和8(2026)年度下期 一般助成（東日本） 障害児・者（含む難病）に対する支援活動への助成募集 ※熊本地震復興支援枠あり",
+  "url": "https://fields.canpan.info/grant/detail/2562",
+  "also_at": [],
+  "decide_by": "2027-01-23",
+  "decide_rush_days": null
+ },
+ {
   "amount_max_yen": null,
   "amount_note": "",
   "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/206/",
@@ -861,51 +1001,46 @@
   "decide_rush_days": null
  },
  {
-  "title": "令和8(2026)年度下期 一般助成（東日本） 障害児・者（含む難病）に対する支援活動への助成募集 ※熊本地震復興支援枠あり",
-  "provider": "洲崎福祉財団",
-  "summary": "障害のある子どもや大人（難病の方を含む）の自立と暮らしの向上のための活動に使える助成金です。福祉車両や一般車両、物品の購入、施設の工事などが対象で、熊本県の団体向けに2026年熊本地震の復興支援枠があります。",
-  "deadline": "2027-02-13",
-  "deadline_note": "受付期間は2027年1月5日〜2月13日（消印有効）。郵送で申請します。事業期間は2027年6月1日〜11月30日です。",
-  "amount_max_yen": 4000000,
-  "amount_note": "1件あたりの上限は、福祉車両400万円、一般車両250万円、施設工事300万円、物品購入200万円、その他200万円です。下限はいずれも10万円です。半期の予算総額は5,000万円で、申請額から減らされることがあります。",
+  "amount_max_yen": 150000,
+  "amount_note": "1件あたり上限15万円です。熊本県内の助成枠は合計45万円で、減額される場合があります。",
+  "apply_url": "https://www.akaihane-kumamoto.jp/2026/12/11/4169/",
+  "deadline": "2027-01-15",
+  "deadline_note": "必着。郵送またはメールで提出します。結果の公表と送金は2月中の予定です。対象期間は2026年4月1日〜2027年3月31日で、さかのぼって対象になります。",
   "eligible_types": [
-   "一般社団法人（非営利型）",
-   "一般財団法人",
-   "公益社団法人",
-   "公益財団法人",
-   "社会福祉法人",
+   "任意団体",
+   "ボランティア団体",
    "NPO法人",
-   "認定NPO法人",
-   "任意団体（条件付き）",
-   "難病患者会"
+   "法人格不問"
   ],
-  "region_scope": "熊本県",
-  "themes": [
-   "障害児・者",
-   "難病",
-   "福祉",
-   "震災復興",
-   "生活再建"
-  ],
-  "fit_programs": [
-   "01",
-   "03"
-  ],
-  "fit_score": 35,
-  "fit_reason": "熊本県の団体は熊本地震の復興支援枠で応募できます。任意団体は「3年以上の活動実績」と「2年以内に法人を設立する準備」の両方が必要で、さらに障害のある方の支援が中心の事業でなければならないため、うきのわの今の活動とはつながりが弱いです。また、宗教に偏る団体や事業は対象外とされているので、お寺を拠点にしていることをどう説明するかにも注意が必要です。",
-  "apply_url": "https://fields.canpan.info/grant/detail/2562",
-  "program_key": "洲崎福祉財団|一般助成",
-  "is_grant_program": true,
-  "url": "https://fields.canpan.info/grant/detail/2562",
-  "source_id": "canpan-grant",
-  "source_name": "CANPAN 助成制度",
-  "source_dedicated": true,
-  "public_ok": true,
   "first_seen": "2026-12-14",
+  "fit_programs": [
+   "03",
+   "05"
+  ],
+  "fit_reason": "法人格を問わないため任意団体でも応募できますが、こども食堂を6か月以上続けている団体が対象で、うきのわは現在こども食堂を運営していないため、そのままでは応募が難しいです。また、特定の宗教を広めることを目的とする団体は対象外のため、寺を拠点にしていても宗教を広める団体ではないことを説明する必要があります。",
+  "fit_score": 30,
+  "is_grant_program": true,
   "last_checked": "2026-12-14",
+  "program_key": "熊本県共同募金会|篠原欣子記念財団こども食堂応援プログラム",
+  "provider": "社会福祉法人熊本県共同募金会（原資：一般財団法人篠原欣子記念財団、赤い羽根福祉基金助成）",
+  "public_ok": true,
+  "region_scope": "熊本県",
+  "source_dedicated": false,
+  "source_id": "akaihane-kumamoto",
+  "source_name": "熊本県共同募金会（赤い羽根くまもと）",
   "status": "open",
+  "summary": "こども食堂で、ふだんの運営費ではまかなえないイベントの開催、大型備品の購入、ネットワークづくりや啓発、学習支援など新しい取り組みにかかる費用を助成します。食材費や賃料などの通常経費だけの申請や人件費は対象外です。",
+  "themes": [
+   "こども食堂",
+   "子ども",
+   "居場所",
+   "学習支援",
+   "地域福祉"
+  ],
+  "title": "令和8年度「篠原欣子記念財団こども食堂応援プログラム」",
+  "url": "https://www.akaihane-kumamoto.jp/2026/12/11/4169/",
   "also_at": [],
-  "decide_by": "2027-01-23",
+  "decide_by": "2026-12-25",
   "decide_rush_days": null
  },
  {
@@ -983,49 +1118,6 @@
   "url": "https://www.janpia.or.jp/dormant-deposits/po/",
   "also_at": [],
   "decide_by": null,
-  "decide_rush_days": null
- },
- {
-  "title": "令和8年度「篠原欣子記念財団こども食堂応援プログラム」",
-  "provider": "社会福祉法人熊本県共同募金会（原資：一般財団法人篠原欣子記念財団、赤い羽根福祉基金助成）",
-  "summary": "こども食堂で、ふだんの運営費ではまかなえないイベントの開催、大型備品の購入、ネットワークづくりや啓発、学習支援など新しい取り組みにかかる費用を助成します。食材費や賃料などの通常経費だけの申請や人件費は対象外です。",
-  "deadline": "2027-01-15",
-  "deadline_note": "必着。郵送またはメールで提出します。結果の公表と送金は2月中の予定です。対象期間は2026年4月1日〜2027年3月31日で、さかのぼって対象になります。",
-  "amount_max_yen": 150000,
-  "amount_note": "1件あたり上限15万円です。熊本県内の助成枠は合計45万円で、減額される場合があります。",
-  "eligible_types": [
-   "任意団体",
-   "ボランティア団体",
-   "NPO法人",
-   "法人格不問"
-  ],
-  "region_scope": "熊本県",
-  "themes": [
-   "こども食堂",
-   "子ども",
-   "居場所",
-   "学習支援",
-   "地域福祉"
-  ],
-  "fit_programs": [
-   "03",
-   "05"
-  ],
-  "fit_score": 30,
-  "fit_reason": "法人格を問わないため任意団体でも応募できますが、こども食堂を6か月以上続けている団体が対象で、うきのわは現在こども食堂を運営していないため、そのままでは応募が難しいです。また、特定の宗教を広めることを目的とする団体は対象外のため、寺を拠点にしていても宗教を広める団体ではないことを説明する必要があります。",
-  "apply_url": "https://www.akaihane-kumamoto.jp/2026/12/11/4169/",
-  "program_key": "熊本県共同募金会|篠原欣子記念財団こども食堂応援プログラム",
-  "is_grant_program": true,
-  "url": "https://www.akaihane-kumamoto.jp/2026/12/11/4169/",
-  "source_id": "akaihane-kumamoto",
-  "source_name": "熊本県共同募金会（赤い羽根くまもと）",
-  "source_dedicated": false,
-  "public_ok": true,
-  "first_seen": "2026-12-14",
-  "last_checked": "2026-12-14",
-  "status": "open",
-  "also_at": [],
-  "decide_by": "2026-12-25",
   "decide_rush_days": null
  }
 ]
