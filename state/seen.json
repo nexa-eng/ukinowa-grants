@@ -24,10 +24,20 @@
   "is_grant": false,
   "reason": "not_grant"
  },
+ "https://fields.canpan.info/organization/detail/1101678207": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://fields.canpan.info/organization/detail/1114656539": {
   "first_seen": "2026-10-01",
   "is_grant": false,
   "reason": "not_grant"
+ },
+ "https://fields.canpan.info/organization/detail/1148102237": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
  },
  "https://fields.canpan.info/organization/detail/1153582760": {
   "first_seen": "2026-10-19",
@@ -1664,6 +1674,176 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://j-net21.smrj.go.jp/snavi/articles/199047": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199093": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199153": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199155": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199157": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199158": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199162": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199163": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199164": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199165": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199167": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199168": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199170": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199171": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199173": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199175": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199177": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199179": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199181": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199182": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199183": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199186": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199187": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199189": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199191": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199194": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199196": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199198": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199199": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199200": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199231": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199234": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199236": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://j-net21.smrj.go.jp/snavi/articles/199239": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://kyusyu-rokin.com/": {
   "first_seen": "2026-10-01",
   "is_grant": false,
@@ -2479,6 +2659,11 @@
   "is_grant": false,
   "reason": "not_grant"
  },
+ "https://www.akaihane-kumamoto.jp/2026/12/21/4179/": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.akaihane.or.jp/chuo/": {
   "first_seen": "2026-10-01",
   "is_grant": false,
@@ -2791,6 +2976,11 @@
  },
  "https://www.akaihane.or.jp/visit-report/08/": {
   "first_seen": "2026-12-21",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.akaihane.or.jp/visit-report/09/": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -4254,6 +4444,11 @@
   "is_grant": false,
   "reason": "not_grant"
  },
+ "https://www.janpia.or.jp/notice/news_20261225_01": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
  "https://www.janpia.or.jp/other/accessibility/": {
   "first_seen": "2026-10-01",
   "is_grant": false,
@@ -4744,6 +4939,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.kvoad.com/2026/12/blog-post.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.mlit.go.jp/jutakukentiku/house/akiya-model-07/adopted-name-list.html": {
   "first_seen": "2026-10-01",
   "is_grant": false,
@@ -5094,6 +5294,31 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.nippon-foundation.or.jp/who/news/information/2026/20261221-127050.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.nippon-foundation.or.jp/who/news/information/2026/20261222-127061.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.nippon-foundation.or.jp/who/news/information/2026/20261222-127138.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.nippon-foundation.or.jp/who/news/information/2026/20261223-127155.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.nippon-foundation.or.jp/who/news/information/2026/20261224-127281.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
  "https://www.parea.pref.kumamoto.jp/2026/08/18/%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%ef%bc%882026%e5%b9%b4%e5%ba%a6%ef%bc%89%e3%81%8f%e3%81%be%e3%82%82%e3%81%a8%e7%9c%8c%e6%b0%91%e3%82%ab%e3%83%ac%e3%83%83%e3%82%b8%e3%83%91%e3%83%ac%e3%82%a2-4/": {
   "first_seen": "2026-10-01",
   "is_grant": false,
@@ -5334,6 +5559,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.parea.pref.kumamoto.jp/2026/12/10/%e6%83%85%e5%a0%b1%e3%83%a9%e3%82%a4%e3%83%96%e3%83%a9%e3%83%aa%e3%83%bc%e3%81%a0%e3%82%88%e3%82%8avol-176%e3%82%92%e7%99%ba%e8%a1%8c%e3%81%97%e3%81%be%e3%81%97%e3%81%9f/": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.parea.pref.kumamoto.jp/2026/12/10/parearoom_tsuushin_202612_102/": {
   "first_seen": "2026-12-14",
   "is_grant": false,
@@ -5346,6 +5576,41 @@
  },
  "https://www.parea.pref.kumamoto.jp/2026/12/17/%e7%89%b9%e5%ae%9a%e9%9d%9e%e5%96%b6%e5%88%a9%e6%b4%bb%e5%8b%95%e4%bf%83%e9%80%b2%e6%b3%95%e3%81%ab%e5%9f%ba%e3%81%a5%e3%81%8f%e7%b8%a6%e8%a6%a7%e6%83%85%e5%a0%b1%ef%bc%88%e8%a8%ad%e7%ab%8b%e8%aa%8d-5/": {
   "first_seen": "2026-12-21",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.parea.pref.kumamoto.jp/2026/12/21/setsurituninsho_yoyoproject/": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.parea.pref.kumamoto.jp/2026/12/23/%e3%80%8c%e3%83%91%e3%83%ac%e3%82%a2%e3%81%ae%e6%97%a5%e3%80%8d%e5%81%a5%e5%ba%b7%e8%ac%9b%e6%bc%94%e4%bc%9a%e3%80%8e%e3%81%82%e3%81%aa%e3%81%a9%e3%82%8c%e3%81%aa%e3%81%84%e3%81%b6%e3%82%89%e3%81%b6/": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
+ "https://www.parea.pref.kumamoto.jp/2026/12/23/%e3%80%8c%e3%83%91%e3%83%ac%e3%82%a2%e3%81%ae%e6%97%a5%e3%80%8d%e6%ad%b4%e5%8f%b2%e8%ac%9b%e6%bc%94%e4%bc%9a%e3%80%8e%e6%98%8e%e6%b2%bb%e7%b6%ad%e6%96%b0%e3%81%ae%e8%bb%8b%e3%81%bf%e2%80%95%e7%86%8a/": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
+ "https://www.parea.pref.kumamoto.jp/2026/12/23/%e3%83%91%e3%83%ac%e3%82%a2%e3%81%94%e5%88%a9%e7%94%a8%e6%a1%88%e5%86%85/": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.parea.pref.kumamoto.jp/2026/12/23/%e4%bc%9a%e8%ad%b0%e5%ae%a4%e9%96%a2%e4%bf%82%e7%94%b3%e8%ab%8b%e6%9b%b8%e3%81%ae%e3%83%80%e3%82%a6%e3%83%b3%e3%83%ad%e3%83%bc%e3%83%89%e3%81%af%e3%81%93%e3%81%a1%e3%82%89%e3%81%8b%e3%82%89/": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.parea.pref.kumamoto.jp/2026/12/24/npo_jigyohoukokushosakuseiseminar_20270210/": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.parea.pref.kumamoto.jp/2026/12/24/npo_seminar_20270303/": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -5456,6 +5721,11 @@
  },
  "https://www.post.japanpost.jp/about/csr/society/donation/2023.pdf": {
   "first_seen": "2026-10-01",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.post.japanpost.jp/about/csr/society/donation/2024.pdf": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -5884,6 +6154,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/site/amakusa/243449.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/site/amakusa/255986.html": {
   "first_seen": "2026-11-23",
   "is_grant": false,
@@ -5956,6 +6231,16 @@
  },
  "https://www.pref.kumamoto.jp/site/chiji/287046.html": {
   "first_seen": "2026-12-21",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/site/chiji/287154.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/site/chiji/287737.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -6099,6 +6384,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/site/kaigo/287169.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/site/kenhoku/184494.html": {
   "first_seen": "2026-10-01",
   "is_grant": false,
@@ -6179,6 +6469,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/site/kennan/287194.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/site/kennan/8470.html": {
   "first_seen": "2026-11-23",
   "is_grant": false,
@@ -6236,6 +6531,11 @@
  },
  "https://www.pref.kumamoto.jp/site/kyouiku/220646.html": {
   "first_seen": "2026-11-30",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/site/kyouiku/235785.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -6434,6 +6734,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/site/kyouiku/287759.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/site/kyouiku/52221.html": {
   "first_seen": "2026-11-09",
   "is_grant": false,
@@ -6509,6 +6814,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/site/saiyou/286758.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/site/shinkisyunou/204149.html": {
   "first_seen": "2026-12-14",
   "is_grant": false,
@@ -6526,6 +6836,11 @@
  },
  "https://www.pref.kumamoto.jp/site/tamaws/178242.html": {
   "first_seen": "2026-10-01",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/site/tamaws/207760.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -6614,6 +6929,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/1/285116.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/10/179344.html": {
   "first_seen": "2026-12-07",
   "is_grant": false,
@@ -6634,6 +6954,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/10/286952.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
  "https://www.pref.kumamoto.jp/soshiki/100/1272.html": {
   "first_seen": "2026-11-30",
   "is_grant": false,
@@ -6641,6 +6966,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/100/1280.html": {
   "first_seen": "2026-11-30",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/101/223149.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -6724,6 +7054,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/105/282226.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/105/283005.html": {
   "first_seen": "2026-10-26",
   "is_grant": false,
@@ -6741,6 +7076,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/108/282173.html": {
   "first_seen": "2026-10-19",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/108/286455.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -6769,8 +7109,18 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/11/286637.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/113/254656.html": {
   "first_seen": "2026-10-05",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/115/235454.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -6806,6 +7156,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/115/284403.html": {
   "first_seen": "2026-11-23",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/115/287278.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -6914,6 +7269,16 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/125/64444.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/125/73467.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/128/279356.html": {
   "first_seen": "2026-10-19",
   "is_grant": false,
@@ -6941,6 +7306,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/13/140565.html": {
   "first_seen": "2026-11-16",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/130/247490.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -7059,6 +7429,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/148/259697.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/148/280899.html": {
   "first_seen": "2026-10-12",
   "is_grant": false,
@@ -7154,6 +7529,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/174/286173.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
  "https://www.pref.kumamoto.jp/soshiki/18/253301.html": {
   "first_seen": "2026-11-23",
   "is_grant": false,
@@ -7194,6 +7574,11 @@
   "is_grant": false,
   "reason": "not_grant"
  },
+ "https://www.pref.kumamoto.jp/soshiki/188/286862.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
  "https://www.pref.kumamoto.jp/soshiki/19/285251.html": {
   "first_seen": "2026-11-30",
   "is_grant": false,
@@ -7201,6 +7586,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/195/217504.html": {
   "first_seen": "2026-11-30",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/197/286981.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -7289,6 +7679,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/21/253663.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/21/286558.html": {
   "first_seen": "2026-12-21",
   "is_grant": false,
@@ -7299,6 +7694,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/21/50451.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
  "https://www.pref.kumamoto.jp/soshiki/219/285518.html": {
   "first_seen": "2026-12-07",
   "is_grant": false,
@@ -7306,6 +7706,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/22/233762.html": {
   "first_seen": "2026-10-05",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/22/271896.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -7449,6 +7854,16 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/27/287568.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/27/287574.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/28/278201.html": {
   "first_seen": "2026-10-05",
   "is_grant": false,
@@ -7469,6 +7884,11 @@
   "is_grant": false,
   "reason": "not_grant"
  },
+ "https://www.pref.kumamoto.jp/soshiki/29/286843.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
  "https://www.pref.kumamoto.jp/soshiki/3/284474.html": {
   "first_seen": "2026-11-16",
   "is_grant": false,
@@ -7476,6 +7896,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/3/286174.html": {
   "first_seen": "2026-12-14",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/30/119140.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "not_grant"
  },
@@ -7499,6 +7924,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/30/253361.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/30/281975.html": {
   "first_seen": "2026-10-19",
   "is_grant": false,
@@ -7506,6 +7936,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/30/283106.html": {
   "first_seen": "2026-11-02",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/30/284978.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -7529,6 +7964,16 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/32/253322.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/32/253594.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/32/280418.html": {
   "first_seen": "2026-10-01",
   "is_grant": false,
@@ -7538,6 +7983,11 @@
   "first_seen": "2026-12-21",
   "is_grant": false,
   "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/32/287486.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
  },
  "https://www.pref.kumamoto.jp/soshiki/33/157157.html": {
   "first_seen": "2026-10-01",
@@ -7553,6 +8003,11 @@
   "first_seen": "2026-10-12",
   "is_grant": false,
   "reason": "not_grant"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/33/223111.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
  },
  "https://www.pref.kumamoto.jp/soshiki/33/244751.html": {
   "first_seen": "2026-10-01",
@@ -7629,6 +8084,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/35/287294.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/36/282483.html": {
   "first_seen": "2026-11-02",
   "is_grant": false,
@@ -7649,6 +8109,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/39/2009.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/39/224987.html": {
   "first_seen": "2026-11-02",
   "is_grant": false,
@@ -7661,6 +8126,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/39/248889.html": {
   "first_seen": "2026-12-14",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/39/258411.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -7686,6 +8156,21 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/39/285542.html": {
   "first_seen": "2026-12-14",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/39/286902.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/39/286915.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/39/50665.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -7736,6 +8221,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/42/285745.html": {
   "first_seen": "2026-12-07",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/42/287171.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -7849,6 +8339,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/45/286605.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
+ },
  "https://www.pref.kumamoto.jp/soshiki/45/87082.html": {
   "first_seen": "2026-11-04",
   "is_grant": false,
@@ -7856,6 +8351,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/46/206122.html": {
   "first_seen": "2026-11-02",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/47/253460.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -7869,10 +8369,20 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/49/272871.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/49/283728.html": {
   "first_seen": "2026-11-09",
   "is_grant": false,
   "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/49/286449.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "not_grant"
  },
  "https://www.pref.kumamoto.jp/soshiki/49/74502.html": {
   "first_seen": "2026-11-16",
@@ -7904,6 +8414,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/50/254183.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/50/255232.html": {
   "first_seen": "2026-10-01",
   "is_grant": false,
@@ -7916,6 +8431,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/50/285438.html": {
   "first_seen": "2026-11-30",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/50/287708.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -7936,6 +8456,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/51/51615.html": {
   "first_seen": "2026-11-02",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/52/263186.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -8066,6 +8591,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/56/286670.html": {
   "first_seen": "2026-12-21",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/57/116856.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -8224,6 +8754,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/62/253759.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/62/265592.html": {
   "first_seen": "2026-11-02",
   "is_grant": false,
@@ -8334,6 +8869,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/62/286919.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/63/189252.html": {
   "first_seen": "2026-11-09",
   "is_grant": false,
@@ -8384,6 +8924,11 @@
   "is_grant": false,
   "reason": "not_grant"
  },
+ "https://www.pref.kumamoto.jp/soshiki/63/253482.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/63/281757.html": {
   "first_seen": "2026-10-12",
   "is_grant": false,
@@ -8411,6 +8956,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/63/284687.html": {
   "first_seen": "2026-11-30",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/63/287035.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -8539,6 +9089,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/70/252690.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/71/108251.html": {
   "first_seen": "2026-10-01",
   "is_grant": false,
@@ -8551,6 +9106,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/72/150312.html": {
   "first_seen": "2026-10-26",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/74/254328.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -8571,6 +9131,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/74/286437.html": {
   "first_seen": "2026-12-14",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/74/80165.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -8631,6 +9196,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/76/284054.html": {
   "first_seen": "2026-11-16",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/76/286944.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -8734,6 +9304,11 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/84/286604.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/85/137336.html": {
   "first_seen": "2026-11-02",
   "is_grant": false,
@@ -8764,8 +9339,28 @@
   "is_grant": false,
   "reason": "prefilter"
  },
+ "https://www.pref.kumamoto.jp/soshiki/9/286531.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/9/286533.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/9/286540.html": {
+  "first_seen": "2026-12-28",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
  "https://www.pref.kumamoto.jp/soshiki/90/1891.html": {
   "first_seen": "2026-12-21",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/90/1893.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },
@@ -8796,6 +9391,11 @@
  },
  "https://www.pref.kumamoto.jp/soshiki/92/252484.html": {
   "first_seen": "2026-11-04",
+  "is_grant": false,
+  "reason": "prefilter"
+ },
+ "https://www.pref.kumamoto.jp/soshiki/92/286853.html": {
+  "first_seen": "2026-12-28",
   "is_grant": false,
   "reason": "prefilter"
  },

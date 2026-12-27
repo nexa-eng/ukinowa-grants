@@ -225,6 +225,45 @@
   "title": "2027年度 県域安全事業助成",
   "url": "https://fields.canpan.info/grant/detail/2141"
  },
+ "https://fields.canpan.info/grant/detail/2280": {
+  "amount_max_yen": 1000000,
+  "amount_note": "助成金の総額は1,500万円です。昨年度は64件の応募があり、17件が採択されました。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2280",
+  "deadline": "2027-02-26",
+  "deadline_note": "募集期間は2027年1月4日から2027年2月26日まで（現在は募集予定）。決定は6月下旬から7月上旬頃の予定です。",
+  "eligible_types": [
+   "社会的養護関連施設",
+   "公益法人",
+   "社会福祉法人",
+   "NPO法人"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "05"
+  ],
+  "fit_reason": "応募できるのは児童養護施設などの施設、公益法人、社会福祉法人、NPO法人に限られています。任意団体のうきのわは応募できず、準備中の一般社団法人（非営利型）も対象外で、内容も社会的養護の子ども向けのため合いません。",
+  "fit_score": 8,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "葉田財団|子ども未来助成事業",
+  "provider": "公益財団法人葉田財団",
+  "public_ok": true,
+  "region_scope": "不明",
+  "source_dedicated": true,
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "status": "open",
+  "summary": "社会的養護が必要な子どもや発達障がいのある子どもの心と体の成長、自立を支える事業に使える助成金です。児童養護施設などの施設や、子どもの福祉に取り組む法人の事業が対象です。",
+  "themes": [
+   "子ども",
+   "社会的養護",
+   "発達障がい",
+   "自立支援",
+   "児童福祉"
+  ],
+  "title": "2027年度葉田財団子ども未来助成事業",
+  "url": "https://fields.canpan.info/grant/detail/2280"
+ },
  "https://fields.canpan.info/grant/detail/2336": {
   "amount_max_yen": 10000000,
   "amount_note": "共同研究は1件につき500万円〜1,000万円程度、個人研究は1件につき100万円〜200万円程度です。助成金総額は5,500万円です。",
@@ -317,7 +356,7 @@
   "source_dedicated": true,
   "source_id": "canpan-grant",
   "source_name": "CANPAN 助成制度",
-  "status": "open",
+  "status": "closed",
   "summary": "九州で、おおむね高校生までの子どもを対象に行う自然保全や自然体験、エコ活動への助成です。里山の整備や竹を使ったものづくり、農業体験、災害からの復旧を通じて防災を学ぶ活動などが例に挙がっています。",
   "themes": [
    "環境保全",
@@ -1741,7 +1780,7 @@
   "source_dedicated": true,
   "source_id": "canpan-grant",
   "source_name": "CANPAN 助成制度",
-  "status": "open",
+  "status": "closed",
   "summary": "さまざまな格差で困難を抱える子どもや若者が、希望を持って成長し自立する力を伸ばせるよう支える活動に使える資金です。既存事業の発展や新しい事業づくりが対象で、スタッフの人件費や管理費も含められます。",
   "themes": [
    "子ども",
@@ -2016,7 +2055,7 @@
   "source_dedicated": true,
   "source_id": "canpan-grant",
   "source_name": "CANPAN 助成制度",
-  "status": "open",
+  "status": "closed",
   "summary": "静岡県内で行う「環境保全」「交通安全」「福祉支援」「防災活動」をテーマにした、新しい事業や既存の取り組みを改善する事業に使える資金です。事業費の8割までが助成されます。",
   "themes": [
    "環境保全",
@@ -2052,7 +2091,7 @@
   "source_dedicated": true,
   "source_id": "canpan-grant",
   "source_name": "CANPAN 助成制度",
-  "status": "open",
+  "status": "closed",
   "summary": "静岡市・焼津市・藤枝市で行う、環境保護や自然災害への備え、令和7年台風第15号の被災地支援、地域課題の解決に向けた活動に使える助成金です。対象期間は2026年10月1日から2028年3月31日までです。",
   "themes": [
    "防災",
@@ -2090,7 +2129,7 @@
   "source_dedicated": true,
   "source_id": "canpan-grant",
   "source_name": "CANPAN 助成制度",
-  "status": "open",
+  "status": "closed",
   "summary": "静岡県内での災害復興支援活動のうち、新しい事業や、団体がすでに行っている取り組みの課題を改善する事業に使える資金です。助成の対象期間は2026年10月1日から2028年3月31日までです。",
   "themes": [
    "災害",
@@ -2125,7 +2164,7 @@
   "source_dedicated": true,
   "source_id": "canpan-grant",
   "source_name": "CANPAN 助成制度",
-  "status": "open",
+  "status": "closed",
   "summary": "静岡県内で行う文化・芸術・スポーツの振興活動のうち、新しい事業や既存の取り組みを改善する事業に使える資金です。事業費の8割までが助成されます。",
   "themes": [
    "文化",
@@ -2160,7 +2199,7 @@
   "source_dedicated": true,
   "source_id": "canpan-grant",
   "source_name": "CANPAN 助成制度",
-  "status": "open",
+  "status": "closed",
   "summary": "富士山を未来へ引き継ぐための、新しい事業や今の取り組みを改善する事業に使える資金です。申請団体が自ら単独で主催する活動が対象です。",
   "themes": [
    "環境保全",
@@ -2400,6 +2439,213 @@
   ],
   "title": "大和証券グループ 子ども支援団体対象「NPO組織基盤助成 ボランティア推進プログラム」2027",
   "url": "https://fields.canpan.info/grant/detail/2567"
+ },
+ "https://fields.canpan.info/grant/detail/2568": {
+  "amount_max_yen": 5000000,
+  "amount_note": "助成金の総額は3,000万円です。昨年度は16件の応募のうち4件が採択されました。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2568",
+  "deadline": "2027-02-18",
+  "deadline_note": "募集期間は2026年12月21日から2027年2月18日まで。結果は2027年5月下旬に決まります。",
+  "eligible_types": [
+   "NPO法人",
+   "公益社団法人",
+   "公益財団法人",
+   "一般社団法人",
+   "一般財団法人",
+   "社会福祉法人"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "01",
+   "02",
+   "03"
+  ],
+  "fit_reason": "災害時の食事提供や避難拠点づくりなど、震災復興支援やTOYONO-VAの活動に直結する内容ですが、任意団体は応募できず、非営利型の法人で活動実績2年以上、登記簿や2025年度の決算書類も必要です。締切の2027年2月18日までに一般社団法人の設立と書類がそろう場合に限り応募を検討できます。",
+  "fit_score": 40,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "日本フィランソロピック財団|FCC災害対応車両基金 車両購入支援プログラム",
+  "provider": "公益財団法人日本フィランソロピック財団",
+  "public_ok": true,
+  "region_scope": "全国",
+  "source_dedicated": true,
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "status": "open",
+  "summary": "災害が起きたときに被災地へ駆けつけて温かい食事を出せるキッチンカーなど、災害対応車両の購入費を助成します。購入した車両は、助成期間内に国の災害対応車両の登録システムへ登録することが条件です。",
+  "themes": [
+   "災害",
+   "被災者支援",
+   "キッチンカー",
+   "炊き出し",
+   "防災"
+  ],
+  "title": "第4回「FCC災害対応車両基金」車両購入支援プログラム",
+  "url": "https://fields.canpan.info/grant/detail/2568"
+ },
+ "https://fields.canpan.info/grant/detail/2569": {
+  "amount_max_yen": 1000000,
+  "amount_note": "助成金の総額は1,000万円です。昨年度は応募3件のうち1件が採択されました。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2569",
+  "deadline": "2027-02-18",
+  "deadline_note": "募集期間は2026年12月21日から2027年2月18日まで。助成の決定は2027年5月下旬の予定です。",
+  "eligible_types": [
+   "任意団体",
+   "NPO法人",
+   "一般社団法人",
+   "社会福祉法人",
+   "企業"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "01",
+   "02",
+   "03"
+  ],
+  "fit_reason": "任意団体でも応募でき、令和8年熊本地震の被災地での炊き出しや、防災・復興イベントが例として挙げられているので、震災復興支援やTOYONO-VAの活動とつながります。ただし、災害時に使う車両を活用することが中心で、活動実績2年以上という条件もあるため、車両を使う連携先があるかどうかと実績の年数を確認する必要があります。",
+  "fit_score": 55,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "日本フィランソロピック財団|FCC災害対応車両基金 普及・啓発支援プログラム",
+  "provider": "公益財団法人日本フィランソロピック財団",
+  "public_ok": true,
+  "region_scope": "全国",
+  "source_dedicated": true,
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "status": "open",
+  "summary": "キッチンカーやトイレカーなど、災害時に動く車両を使った被災地支援を広める活動に使える助成金です。被災地での炊き出しや復興イベント、地区の防災計画づくりなど、事前の防災の取り組みも対象です。",
+  "themes": [
+   "災害対応車両",
+   "防災",
+   "復興",
+   "被災者支援",
+   "炊き出し"
+  ],
+  "title": "第4回「FCC災害対応車両基金」 普及・啓発支援プログラム",
+  "url": "https://fields.canpan.info/grant/detail/2569"
+ },
+ "https://fields.canpan.info/grant/detail/2570": {
+  "amount_max_yen": 1000000,
+  "amount_note": "団体は100万円、個人は30万円が上限で、助成の対象となる経費の合計額の範囲内です。消費税分は対象外です。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2570",
+  "deadline": "2027-01-21",
+  "deadline_note": "オンライン申請は2027年1月21日18:00まで。対象は2027年5月1日以降に始まり、2028年4月30日までに終わる事業です。",
+  "eligible_types": [
+   "個人",
+   "任意団体",
+   "実行委員会",
+   "NPO法人",
+   "一般社団法人"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [],
+  "fit_reason": "東京を拠点に活動し、東京都内か海外で芸術活動を行う新進の芸術家・団体が対象のため、熊本県宇城市で活動するうきのわは対象地域から外れます。事業の内容も芸術活動に限られ、うきのわの防災・復興・地域づくりの事業とは合いません。",
+  "fit_score": 3,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "アーツカウンシル東京|スタートアップ助成",
+  "provider": "アーツカウンシル東京（公益財団法人東京都歴史文化財団）",
+  "public_ok": true,
+  "region_scope": "その他地域",
+  "source_dedicated": true,
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "status": "open",
+  "summary": "東京を拠点に活動する新進の芸術家や芸術団体が、都内や海外で行う公演・展示・アートプロジェクトなどの新しい芸術活動に使える資金です。対象分野は音楽、演劇、舞踊、美術・映像、伝統芸能などです。",
+  "themes": [
+   "芸術",
+   "文化",
+   "公演",
+   "展示",
+   "国際交流"
+  ],
+  "title": "2026年度 第3回 「スタートアップ助成」",
+  "url": "https://fields.canpan.info/grant/detail/2570"
+ },
+ "https://fields.canpan.info/grant/detail/2571": {
+  "amount_max_yen": 10000000,
+  "amount_note": "1団体あたり最大1,000万円（助成期間が2年・3年でも上限は同じ）。助成期間は最長3年。助成総額2,000万円、2団体程度の予定です。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2571",
+  "deadline": "2027-02-02",
+  "deadline_note": "2027年2月2日（火）17時まで。問い合わせは同日12時まで。決定は2027年3月末の予定です。",
+  "eligible_types": [
+   "NPO法人",
+   "社会福祉法人",
+   "公益法人",
+   "一般社団法人（非営利型）",
+   "財団法人",
+   "協同組合"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "01"
+  ],
+  "fit_reason": "対象は法人として3年以上の実績がある中堅以上のフードバンクに限られ、任意団体のうきのわは応募できません。物資配布との関わりはわずかで、事業の中身も合いません。",
+  "fit_score": 5,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "パブリックリソース財団|三菱食品 これからの100年基金",
+  "provider": "パブリックリソース財団",
+  "public_ok": true,
+  "region_scope": "全国",
+  "source_dedicated": true,
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "status": "open",
+  "summary": "地域の中心となる中堅以上のフードバンクが、資金・人材・情報の仕組みなど組織の土台を整え、事業を広げるための助成です。食の支援が必要な人に、より多くの食べ物を続けて届ける仕組みづくりを応援します。",
+  "themes": [
+   "フードバンク",
+   "食支援",
+   "組織基盤強化",
+   "子ども食堂",
+   "フードパントリー"
+  ],
+  "title": "2027年度 第2回「三菱食品 これからの100年基金」",
+  "url": "https://fields.canpan.info/grant/detail/2571"
+ },
+ "https://fields.canpan.info/grant/detail/2572": {
+  "amount_max_yen": 20000000,
+  "amount_note": "地域連携活動支援事業は50万円〜600万円、全国的・広域的ネットワーク活動支援事業は50万円〜2000万円です。事業期間は令和9年4月1日〜令和10年3月31日です。",
+  "apply_url": "https://fields.canpan.info/grant/detail/2572",
+  "deadline": "2027-01-21",
+  "deadline_note": "募集期間は2026年12月25日〜2027年1月21日です。決定は令和9年3月末の予定です。",
+  "eligible_types": [
+   "社会福祉法人",
+   "医療法人",
+   "公益社団法人",
+   "公益財団法人",
+   "NPO法人",
+   "一般社団法人（非営利型）",
+   "一般財団法人（非営利型）",
+   "その他の法人・団体（理事2人以上、意思決定の規約、監事の設置が必要）"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "01"
+  ],
+  "fit_reason": "非営利型の一般社団法人（事業期間中の移行も可）や、理事2人以上・監事を置く団体なら応募できますが、生活困窮者などへの支援を原則1年以上続けている実績が求められます。うきのわの震災支援での物資配布や見守りと重なる部分はあるものの、生活困窮支援が主な目的のため関連は弱めで、締切まで約3週間と短い点にも注意が必要です。",
+  "fit_score": 35,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "福祉医療機構|WAM助成（生活困窮支援事業）",
+  "provider": "独立行政法人 福祉医療機構",
+  "public_ok": true,
+  "region_scope": "全国",
+  "source_dedicated": true,
+  "source_id": "canpan-grant",
+  "source_name": "CANPAN 助成制度",
+  "status": "open",
+  "summary": "物価高騰で苦しい生活困窮者、ひきこもり状態の方、生活困窮家庭のこどもなどへの相談、食料支援、学習支援、見守りなどの活動に使える資金です。支援団体への助言やネットワークづくりといった活動にも使えます。",
+  "themes": [
+   "生活困窮",
+   "ひきこもり",
+   "こども",
+   "食料支援",
+   "見守り"
+  ],
+  "title": "令和9年度WAM助成（生活困窮支援事業）",
+  "url": "https://fields.canpan.info/grant/detail/2572"
  },
  "https://foundation.kirinholdings.com/kobo/": {
   "amount_max_yen": null,
@@ -2884,7 +3130,7 @@
   "source_dedicated": true,
   "source_id": "jnet21-support",
   "source_name": "J-Net21 支援情報",
-  "status": "open",
+  "status": "closed",
   "summary": "燃料価格の値上がりで経営が苦しいタクシー事業者と自動車運転代行事業者に補助金を交付し、経営の負担を軽くするための制度です。",
   "themes": [
    "燃料価格高騰",
@@ -3084,7 +3330,7 @@
   "source_dedicated": true,
   "source_id": "jnet21-support",
   "source_name": "J-Net21 支援情報",
-  "status": "open",
+  "status": "closed",
   "summary": "電気代・燃油代の値上がりの影響を受けている野菜・果樹などの集出荷施設や、米・麦・大豆の共同乾燥施設などの管理者に対し、値上がりした電気代・燃料代を助成します。",
   "themes": [
    "農業",
@@ -3262,6 +3508,39 @@
   "title": "中小企業販路拡大等支援助成金（第2次募集）",
   "url": "https://j-net21.smrj.go.jp/snavi/articles/198155"
  },
+ "https://j-net21.smrj.go.jp/snavi/articles/199081": {
+  "amount_max_yen": null,
+  "amount_note": "借り上げにかかる費用の一部（住んでいる外国人介護職員の自己負担額）を支援します。上限額は本文に書かれていません。",
+  "apply_url": "https://j-net21.smrj.go.jp/snavi/articles/199081",
+  "deadline": "2027-01-29",
+  "deadline_note": "募集期間は2026年12月23日から2027年1月29日正午まで（必着）です。",
+  "eligible_types": [
+   "介護保険施設等を運営する法人"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [],
+  "fit_reason": "介護保険施設などを運営し、外国人の介護職員を雇っている法人向けの制度で、うきのわは応募できず、事業内容とも合いません。",
+  "fit_score": 3,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "熊本県|外国人介護人材住居借上支援事業費補助金",
+  "provider": "熊本県",
+  "public_ok": true,
+  "region_scope": "熊本県",
+  "source_dedicated": true,
+  "source_id": "jnet21-support",
+  "source_name": "J-Net21 支援情報",
+  "status": "open",
+  "summary": "介護保険施設などを運営する法人が、雇っている外国人の介護職員のために住まいを借りる費用の一部（職員本人の負担分）を支援する補助金です。県内の外国人介護職員を増やすことを目的としています。",
+  "themes": [
+   "介護",
+   "外国人材",
+   "住居",
+   "人材確保"
+  ],
+  "title": "令和8年度（2026年度）熊本県外国人介護人材住居借上支援事業費補助金",
+  "url": "https://j-net21.smrj.go.jp/snavi/articles/199081"
+ },
  "https://players-koubolist.kyuplat.com/result/564": {
   "amount_max_yen": 20000000,
   "amount_note": "総額3,500万円で3団体程度を採択予定です。1団体あたり1,000万〜2,000万円です。",
@@ -3326,7 +3605,7 @@
   "source_dedicated": true,
   "source_id": "kyuplat-players-koubo",
   "source_name": "休プラ 実行団体・支援対象団体の公募一覧",
-  "status": "open",
+  "status": "closed",
   "summary": "令和8年熊本地震で被害を受けた熊本県南エリアで、子どもの居場所づくり、地場農家や事業者の再建、住民交流拠点の運営や高齢者・外国人世帯への生活支援などに取り組む団体を支える資金です。事務局体制の強化や関係団体との課題解決の取り組みにも使えます。",
   "themes": [
    "震災復興",
@@ -3449,6 +3728,87 @@
   ],
   "title": "広域災害に備える民間サブシステム構築を見据えた地域主体形成事業（休眠預金 2026年度通常枠）",
   "url": "https://players-koubolist.kyuplat.com/result/569"
+ },
+ "https://players-koubolist.kyuplat.com/result/570": {
+  "amount_max_yen": 20000000,
+  "amount_note": "2つのコースがあります。2,000万円コースは数千万円規模の事業運営の実績があり、複数の団体をまとめる事業向けです。1,000万円コースは地域やテーマで専門性のある団体向けです。採択予定は10団体程度で、助成期間は最長2028年2月末までです。",
+  "apply_url": "https://players-koubolist.kyuplat.com/result/570",
+  "deadline": "2027-01-15",
+  "deadline_note": "2027年1月15日（金）12:00締切。合同相談会は1月5日、個別相談会は12月23日〜1月12日（12月29日〜1月3日を除く、先着順）",
+  "eligible_types": [
+   "任意団体",
+   "NPO法人",
+   "一般社団法人",
+   "その他の非営利団体"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "01",
+   "02",
+   "03",
+   "05"
+  ],
+  "fit_reason": "宇城市が重点地域に指定され、任意団体も応募できるため、うきのわの震災復興支援や居場所・見守りの活動に直結します。被災前からの地域での活動実績が求められ、締切が年末年始をはさんで短いため、1,000万円コースを目安に急いで準備する必要があります。",
+  "fit_score": 86,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "RCF|熊本地震における暮らしとなりわいの再起に向けた復興支援事業",
+  "provider": "一般社団法人RCF",
+  "public_ok": true,
+  "region_scope": "熊本県",
+  "source_dedicated": true,
+  "source_id": "kyuplat-players-koubo",
+  "source_name": "休プラ 実行団体・支援対象団体の公募一覧",
+  "status": "open",
+  "summary": "令和8年熊本地震で被災した人の暮らしの立て直しや、被災した事業者・生産者の仕事の再開に取り組む団体を、お金と伴走の両面で支える制度です。居場所づくり、見守り訪問、住まいの相談、観光や販路づくりなどの活動に使えます。",
+  "themes": [
+   "震災復興",
+   "被災者支援",
+   "居場所・交流",
+   "見守り",
+   "なりわい再建"
+  ],
+  "title": "熊本地震における暮らしとなりわいの再起に向けた復興支援事業（休眠預金 2026年度緊急枠）",
+  "url": "https://players-koubolist.kyuplat.com/result/570"
+ },
+ "https://players-koubolist.kyuplat.com/result/571": {
+  "amount_max_yen": 15000000,
+  "amount_note": "3年間で上限・目安1,500万円の助成に加え、評価のための費用として70万円が出ます。前半に多く配分することもできます。採択予定は3団体です。",
+  "apply_url": "https://players-koubolist.kyuplat.com/result/571",
+  "deadline": "2027-02-10",
+  "deadline_note": "公募期間は2026年12月24日〜2027年2月10日17時です。公募説明会は2027年1月12日に会場とオンラインで開かれ、見逃し配信もあります。",
+  "eligible_types": [
+   "任意団体",
+   "NPO法人",
+   "一般社団法人",
+   "その他の法人"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "03"
+  ],
+  "fit_reason": "法人格を問わないので任意団体も応募でき、実行団体向けの募集ですが、対象地域が和歌山県内に限られているため、熊本県宇城市で活動するうきのわは対象外です。",
+  "fit_score": 5,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "わかやまエヌピーオーセンター|社会から孤立した青少年の地域包括支援事業",
+  "provider": "わかやまエヌピーオーセンター（休眠預金等活用事業の資金分配団体）",
+  "public_ok": true,
+  "region_scope": "その他地域",
+  "source_dedicated": true,
+  "source_id": "kyuplat-players-koubo",
+  "source_name": "休プラ 実行団体・支援対象団体の公募一覧",
+  "status": "open",
+  "summary": "和歌山県内で、不登校・ひきこもり・子育て中の親の孤立など、社会とのつながりが少ない青少年のための居場所づくりや、地域で支える仕組みづくりに使える資金です。2027年4月から2030年2月末までの3年間の活動が対象です。",
+  "themes": [
+   "孤独・孤立",
+   "青少年",
+   "居場所",
+   "不登校・ひきこもり",
+   "多世代交流"
+  ],
+  "title": "社会から孤立した青少年の地域包括支援事業（休眠預金等活用事業 2026年度通常枠 実行団体公募）",
+  "url": "https://players-koubolist.kyuplat.com/result/571"
  },
  "https://www.7midori.org/contents/wp-content/uploads/2026/07/7zaidan_panf_web01.pdf": {
   "amount_max_yen": null,
@@ -3728,6 +4088,82 @@
   ],
   "title": "令和8年度「篠原欣子記念財団こども食堂応援プログラム」",
   "url": "https://www.akaihane-kumamoto.jp/2026/12/11/4169/"
+ },
+ "https://www.akaihane-kumamoto.jp/2026/12/23/4187/": {
+  "amount_max_yen": null,
+  "amount_note": "",
+  "apply_url": "https://www.akaihane-kumamoto.jp/2026/12/23/4187/",
+  "deadline": "2027-01-18",
+  "deadline_note": "2027年1月18日（月）23:59必着",
+  "eligible_types": [
+   "非営利団体",
+   "NPO法人",
+   "任意団体"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "01"
+  ],
+  "fit_reason": "震災復興支援や避難所の支援と内容は合いますが、全国どこでも発災直後に現地に入れること、これまでにボラサポの助成を受けた実績があることが条件のため、地元中心に活動するうきのわは条件を満たすのが難しいと考えられます。過去にボラサポの助成を受けたことがあるかを確かめ、詳しい要項を中央共同募金会のページで確認する必要があります。",
+  "fit_score": 30,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "中央共同募金会|ボラサポ事前登録審査 被災地支援NPO助成事業",
+  "provider": "社会福祉法人中央共同募金会（案内：熊本県共同募金会）",
+  "public_ok": true,
+  "region_scope": "全国",
+  "source_dedicated": false,
+  "source_id": "akaihane-kumamoto",
+  "source_name": "熊本県共同募金会（赤い羽根くまもと）",
+  "status": "open",
+  "summary": "経験のある団体が災害発生時にすぐ被災地に入って支援を始められるよう、事前に登録と審査を行う助成です。採択された団体には、その年度で最初の被災地支援活動を始めるときに助成金が渡されます。",
+  "themes": [
+   "災害",
+   "被災者支援",
+   "避難所",
+   "災害ボランティア",
+   "緊急支援"
+  ],
+  "title": "「ボラサポ（事前登録審査）」2027年度 被災地支援ＮＰＯ助成事業",
+  "url": "https://www.akaihane-kumamoto.jp/2026/12/23/4187/"
+ },
+ "https://www.akaihane-kumamoto.jp/2026/12/23/4191/": {
+  "amount_max_yen": 1500000,
+  "amount_note": "支援対象者1名あたり上限30万円、施設・機関あたり上限150万円です。施設側の支援費用は、支援にかかる費用全体の3分の1までです。",
+  "apply_url": "https://www.akaihane-kumamoto.jp/2026/12/23/4191/",
+  "deadline": "2027-01-25",
+  "deadline_note": "2027年1月25日（月）23:59厳守",
+  "eligible_types": [
+   "児童養護施設",
+   "自立援助ホーム",
+   "児童家庭支援センター",
+   "フォスタリング機関",
+   "退所児童等支援事業所"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [],
+  "fit_reason": "応募できるのは児童養護施設や自立援助ホームなどの専門施設・機関に限られており、任意団体のうきのわは応募できません。内容も退所者の再就職支援で、うきのわの事業とは重なりません。",
+  "fit_score": 2,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "中央共同募金会|赤い羽根福祉基金 盛和塾 リスタート(再就職)応援助成",
+  "provider": "社会福祉法人 中央共同募金会",
+  "public_ok": true,
+  "region_scope": "全国",
+  "source_dedicated": false,
+  "source_id": "akaihane-kumamoto",
+  "source_name": "熊本県共同募金会（赤い羽根くまもと）",
+  "status": "open",
+  "summary": "児童養護施設などを退所した人が仕事を辞めたあと、次の仕事を探すときに、お金の支援も含めて寄り添って手助けする施設・機関のための助成です。支援を受ける人の求職活動や生活の費用と、施設側の支援の費用に使えます。",
+  "themes": [
+   "社会的養護",
+   "児童養護施設退所者",
+   "再就職",
+   "就労支援",
+   "伴走支援"
+  ],
+  "title": "赤い羽根福祉基金「盛和塾 リスタート(再就職)応援助成」2027年度",
+  "url": "https://www.akaihane-kumamoto.jp/2026/12/23/4191/"
  },
  "https://www.akaihane.or.jp/josei/": {
   "amount_max_yen": null,
@@ -4061,6 +4497,44 @@
   ],
   "title": "「ボラサポ・令和8年熊本地震」第2回中長期助成",
   "url": "https://www.akaihane.or.jp/saigai-news/50880/"
+ },
+ "https://www.akaihane.or.jp/saigai-news/51298/": {
+  "amount_max_yen": null,
+  "amount_note": "",
+  "apply_url": "https://www.akaihane.or.jp/saigai-news/51298/",
+  "deadline": "2027-01-18",
+  "deadline_note": "2027年1月18日（月）23:59必着。web応募フォーム「e応募」のみで受け付けます",
+  "eligible_types": [
+   "非営利団体",
+   "NPO法人",
+   "任意団体"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "01"
+  ],
+  "fit_reason": "非営利団体なら応募できますが、被災地支援の実績に加えて「ボラサポの助成を受けた実績」があり、全国どこでも災害直後から現地に入れることが条件です。うきのわは地元での支援が中心で、ボラサポの助成を受けた実績がなければ応募できないため、関わりは弱いです。",
+  "fit_score": 25,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "中央共同募金会|ボラサポ（事前登録審査）被災地支援ＮＰＯ助成事業",
+  "provider": "社会福祉法人中央共同募金会",
+  "public_ok": true,
+  "region_scope": "全国",
+  "source_dedicated": true,
+  "source_id": "akaihane-vorasapo",
+  "source_name": "中央共同募金会 ボラサポ",
+  "status": "open",
+  "summary": "国内で災害が起きたとき、経験のある団体がすぐに被災地に入って支援を始められるよう、事前に審査して登録しておく助成です。採択された団体には、その年度で最初の被災地支援を始めるときに助成金が渡されます。",
+  "themes": [
+   "災害",
+   "被災者支援",
+   "避難所",
+   "災害ボランティア",
+   "家屋保全"
+  ],
+  "title": "「ボラサポ（事前登録審査）」2027年度 被災地支援ＮＰＯ助成事業",
+  "url": "https://www.akaihane.or.jp/saigai-news/51298/"
  },
  "https://www.akaihane.or.jp/saigai-news/vorasapo/49434/": {
   "amount_max_yen": null,
@@ -5119,7 +5593,7 @@
   "source_dedicated": true,
   "source_id": "kumamoto-shakyo-grants",
   "source_name": "熊本県社会福祉協議会 助成金情報",
-  "status": "open",
+  "status": "closed",
   "summary": "九州で子どもたち（おおむね高校生まで）を対象に、山・川・海の保全や自然・資源の大切さを学ぶ活動に使える助成金です。活動期間は2027年4月1日から2028年3月26日までです。",
   "themes": [
    "環境",
@@ -5320,6 +5794,171 @@
   ],
   "title": "洲崎福祉財団 令和8（2026）年度 継続助成（西日本・首都圏）",
   "url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2316"
+ },
+ "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2328": {
+  "amount_max_yen": 2500000,
+  "amount_note": "上限額は区分ごとに異なります。企画開催・物品購入は100万円、工事は150万円、車両購入は250万円です。どの区分も、助成されるのは対象費用の80％以内です。",
+  "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2328",
+  "deadline": "2027-02-18",
+  "deadline_note": "公募期間は2027年1月12日（火）から2月18日（木）までです。",
+  "eligible_types": [
+   "任意団体",
+   "NPO法人",
+   "一般社団法人",
+   "社会福祉法人",
+   "ボランティア団体"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "03",
+   "02"
+  ],
+  "fit_reason": "法人格の有無は問われないため、任意団体のうきのわも応募できます。ただし、障がいのある人などへの支援が中心の助成なので、TOYONO-VAや寺院の防災拠点を障がいのある人の支援に役立てる事業として組み立てられる場合に限り、応募を検討できる程度の関連にとどまります。",
+  "fit_score": 35,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "木口福祉財団|地域福祉振興助成",
+  "provider": "公益財団法人木口福祉財団",
+  "public_ok": true,
+  "region_scope": "不明",
+  "source_dedicated": true,
+  "source_id": "kumamoto-shakyo-grants",
+  "source_name": "熊本県社会福祉協議会 助成金情報",
+  "status": "open",
+  "summary": "障がいのある人などを支える福祉活動やボランティア活動を行う団体に、講演会やイベントの開催、備品の購入、施設の新設・改修工事、車両の購入の費用を助成します。対象となるのは、2027年9月1日から2028年8月31日までに始まり、終わる事業です。",
+  "themes": [
+   "障がい者支援",
+   "福祉",
+   "ボランティア",
+   "備品購入",
+   "車両購入"
+  ],
+  "title": "木口福祉財団 2027年度地域福祉振興助成",
+  "url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2328"
+ },
+ "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2331": {
+  "amount_max_yen": 4000000,
+  "amount_note": "上限は区分ごとに、福祉車両400万円、一般車両250万円、物品購入200万円、施設工事300万円、その他200万円です。下限はいずれも10万円で、予算総額は5,000万円です。",
+  "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2331",
+  "deadline": "2027-02-13",
+  "deadline_note": "受付期間は2027年1月5日〜2027年2月13日（消印有効）です。事業期間は2027年6月1日〜2027年11月30日です。",
+  "eligible_types": [
+   "一般社団法人（非営利型）",
+   "一般財団法人",
+   "公益財団法人",
+   "公益社団法人",
+   "社会福祉法人",
+   "NPO法人",
+   "認定NPO法人",
+   "任意団体（3年以上の実績があり、2年以内に法人設立予定の団体）",
+   "難病患者会"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "01"
+  ],
+  "fit_reason": "熊本地震の復興支援枠があり、法人設立を準備中の任意団体も応募できますが、3年以上の活動実績が必要です。また、障害のある人の生活再建に取り組む事業に限られるため、うきのわの事業と直接重なる部分は少なく、障害のある被災者への支援を組み立てられるかどうか次第です。",
+  "fit_score": 40,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "洲崎福祉財団|一般助成",
+  "provider": "公益財団法人洲崎福祉財団",
+  "public_ok": true,
+  "region_scope": "熊本県",
+  "source_dedicated": true,
+  "source_id": "kumamoto-shakyo-grants",
+  "source_name": "熊本県社会福祉協議会 助成金情報",
+  "status": "open",
+  "summary": "障害のある子どもや大人の自立と暮らしの向上のための活動に使える助成金です。車両、物品の購入、施設の工事などが対象で、熊本県の団体は2026年熊本地震からの復興支援枠で申請できます。",
+  "themes": [
+   "障害者福祉",
+   "自立支援",
+   "震災復興",
+   "熊本地震",
+   "福祉車両"
+  ],
+  "title": "洲崎福祉財団 令和8年度 下期・一般助成（東日本・熊本県）",
+  "url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2331"
+ },
+ "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2339": {
+  "amount_max_yen": 300000,
+  "amount_note": "フードバンク活動用は上限30万円、企画枠は上限10万円、スタートアップ枠は初年度・次年度それぞれ上限5万円（2年目も申請が必要）、こども食堂の新設枠・拡充枠は上限5万円です。こども食堂の運営枠は開催回数と利用人数に応じて計算します。",
+  "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2339",
+  "deadline": "2027-01-15",
+  "deadline_note": "募集期間は2026年12月7日〜2027年1月15日です。助成期間は2027年4月1日〜2028年3月31日です。",
+  "eligible_types": [
+   "任意団体",
+   "個人",
+   "NPO法人",
+   "一般社団法人",
+   "社会福祉法人",
+   "公益財団法人",
+   "公益社団法人"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "05"
+  ],
+  "fit_reason": "団体は熊本市内に拠点や事務所があること、活動も熊本市内で行うことが条件のため、宇城市を拠点とするうきのわは対象外です。子どもの居場所という点では里山体験と重なりますが、応募は難しいです。",
+  "fit_score": 10,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "熊本市|こどもの未来応援基金",
+  "provider": "熊本市（こども政策課）",
+  "public_ok": true,
+  "region_scope": "その他地域",
+  "source_dedicated": true,
+  "source_id": "kumamoto-shakyo-grants",
+  "source_name": "熊本県社会福祉協議会 助成金情報",
+  "status": "open",
+  "summary": "子育て支援や子どもの健全育成、こども食堂、フードバンクなど、子どもを支える活動にかかる費用を助成します。立ち上げ間もない団体向けのスタートアップ枠、模範となる取り組み向けの企画枠、こども食堂用、フードバンク活動用の区分があります。",
+  "themes": [
+   "子育て支援",
+   "子ども",
+   "こども食堂",
+   "居場所",
+   "フードバンク"
+  ],
+  "title": "熊本市 令和9年度 こどもの未来応援基金",
+  "url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2339"
+ },
+ "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2341": {
+  "amount_max_yen": 1000000,
+  "amount_note": "1団体あたり100万円で、最大10団体です。",
+  "apply_url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2341",
+  "deadline": "2027-01-06",
+  "deadline_note": "2027年1月6日（水）正午締切。選考は1月〜2月下旬、結果通知は2月中の予定です。助成期間は4月1日〜12月31日の9か月間です。",
+  "eligible_types": [
+   "NPO法人",
+   "財団法人",
+   "社団法人",
+   "社会福祉法人"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [
+   "05"
+  ],
+  "fit_reason": "法人格のある団体に限られ、活動実績2年以上・年間予算500万円以上という条件もあるため、現在任意団体のうきのわは応募できません。里山体験は子どもとの関わりがありますが、継続的な子ども支援が中心の事業ではないため合いにくいです。",
+  "fit_score": 12,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "ETIC.|大和証券グループ 子ども支援団体対象 NPO組織基盤助成 ボランティア推進プログラム",
+  "provider": "NPO法人ETIC.（大和証券グループと共同）",
+  "public_ok": true,
+  "region_scope": "全国",
+  "source_dedicated": true,
+  "source_id": "kumamoto-shakyo-grants",
+  "source_name": "熊本県社会福祉協議会 助成金情報",
+  "status": "open",
+  "summary": "子どもの支援に取り組む民間非営利団体が、ボランティアとのより良い協働の形を考えて実践する取り組みに使える助成金です。お金に加えて、合同研修や活動相談、他団体とのつながりづくりの支援もあります。",
+  "themes": [
+   "子ども",
+   "ボランティア",
+   "組織基盤強化",
+   "居場所"
+  ],
+  "title": "大和証券グループ 子ども支援団体対象 NPO組織基盤助成 ボランティア推進プログラム",
+  "url": "https://www.fukushi-kumamoto.or.jp/pages/73/detail=1/b_id=367/r_id=2341"
  },
  "https://www.janpia.or.jp/dormant-deposits/po/": {
   "amount_max_yen": null,
@@ -6963,6 +7602,39 @@
   "title": "ふるさとくまもと応援寄附金（ＮＰＯ等支援分）登録団体の募集（随時募集）",
   "url": "https://www.parea.pref.kumamoto.jp/2026/12/15/%e3%81%b5%e3%82%8b%e3%81%95%e3%81%a8%e3%81%8f%e3%81%be%e3%82%82%e3%81%a8%e5%bf%9c%e6%8f%b4%e5%af%84%e9%99%84%e9%87%91%ef%bc%88%ef%bd%8e%ef%bd%90%ef%bd%8f%e7%ad%89%e6%94%af%e6%8f%b4%e5%88%86%ef%bc%89/"
  },
+ "https://www.pref.kumamoto.jp/site/kaigo/274313.html": {
+  "amount_max_yen": 200000,
+  "amount_note": "職員1人あたり月額1万5千円が上限で、1施設につき20万円が上限です。敷金・礼金・光熱水費などは対象外です。",
+  "apply_url": "https://www.pref.kumamoto.jp/site/kaigo/274313.html",
+  "deadline": "2027-01-29",
+  "deadline_note": "令和9年1月29日（金）正午必着。Logoフォームで提出します。",
+  "eligible_types": [
+   "介護サービス事業者（介護保険法の指定・許可を受けた事業者）"
+  ],
+  "first_seen": "2026-12-28",
+  "fit_programs": [],
+  "fit_reason": "応募できるのは県内の介護保険の指定を受けた介護サービス事業者に限られ、うきのわは対象になりません。内容も外国人介護職員の住まいの支援で、うきのわの事業とは関係がありません。",
+  "fit_score": 0,
+  "is_grant_program": true,
+  "last_checked": "2026-12-28",
+  "program_key": "熊本県|外国人介護人材住居借上支援事業費補助金",
+  "provider": "熊本県（健康福祉部 長寿社会局 高齢者支援課）",
+  "public_ok": true,
+  "region_scope": "熊本県",
+  "source_dedicated": false,
+  "source_id": "pref-kumamoto-news",
+  "source_name": "熊本県 新着情報",
+  "status": "open",
+  "summary": "介護保険施設などを運営する事業者が、雇っている外国人介護職員のために住まいを借り上げたとき、職員本人が払う家賃などの一部を補助します。就労1年目の外国人介護職員が対象です。",
+  "themes": [
+   "介護人材",
+   "外国人材",
+   "住居",
+   "介護"
+  ],
+  "title": "令和8年度（2026年度）熊本県外国人介護人材住居借上支援事業費補助金",
+  "url": "https://www.pref.kumamoto.jp/site/kaigo/274313.html"
+ },
  "https://www.pref.kumamoto.jp/soshiki/117/283034.html": {
   "amount_max_yen": null,
   "amount_note": "1戸あたり上限120万円（山あいの地域の中心集落に建てる場合は1戸あたり160万円）。補助率は対象経費の1/5以内（同じく条件を満たせば1/4以内）。1件あたりの総額の上限は書かれていません。",
@@ -7859,7 +8531,7 @@
   "source_dedicated": false,
   "source_id": "pref-kumamoto-news",
   "source_name": "熊本県 新着情報",
-  "status": "open",
+  "status": "closed",
   "summary": "燃料や資材の値上がりで苦しむ県南地域の食品関連の事業者を支えるため、県南産の食材や加工品の売り先や消費を広げる取り組みを補助します。イベント用の宣伝資材づくり、レシピ開発、「くまもと県南フードバレー」を広める取り組みに使えます。",
   "themes": [
    "農林水産物",
@@ -7928,7 +8600,7 @@
   "source_dedicated": false,
   "source_id": "pref-kumamoto-news",
   "source_name": "熊本県 新着情報",
-  "status": "open",
+  "status": "closed",
   "summary": "野菜・果樹などの集出荷施設や、米・麦・大豆の共同乾燥施設などの管理者に対し、2026年6月から9月までの電気代・燃油代の値上がり分を助成します。",
   "themes": [
    "農業",
